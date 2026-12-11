@@ -133,12 +133,12 @@ const photo = (photos as Record<string,{src:string,artist:string,license?:string
       <details open><summary>{languages.map(l => <span class={'lang-'+l}>{detail?.questions.q[l] ?? labels.q[l]}</span>)}</summary>
       <div>{languages.map(l => <p class={'lang-'+l}>{detail?.questions.a[l] ?? group.advice[l]}</p>)}</div></details>
       <details><summary>{languages.map(l => <span class={'lang-'+l}>{visitLabels.where[l]}</span>)}</summary>
-        <div><p><a href={map}>{place.address} · {place.names.vi}</a></p></div>
+        <div><p>{languages.map(l => <span class={'lang-'+l}>{visitLabels.address[l]} · {place.names[l]} </span>)}<a href={map}>{place.address}</a></p></div>
       </details>
       <details><summary>{languages.map(l => <span class={'lang-'+l}>{visitLabels.price[l]}</span>)}</summary>
         <div><p>
-          <a href="#hours">{languages.map(l => <span class={'lang-'+l}>{hoursFor(l) ?? visitLabels.hours[l]}</span>)}</a>
-          {' · '}<a href="#admission">{languages.map(l => <span class={'lang-'+l}>{feeFor(l) ?? visitLabels.admission[l]}</span>)}</a>
+          <a href="#hours">{languages.map(l => <span class={'lang-'+l}>{visitLabels.hours[l]}{hoursFor(l) && ' · ' + hoursFor(l)}</span>)}</a>
+          {' · '}<a href="#admission">{languages.map(l => <span class={'lang-'+l}>{visitLabels.admission[l]}{feeFor(l) && ' · ' + feeFor(l)}</span>)}</a>
         </p></div>
       </details>
       <details><summary>{languages.map(l => <span class={'lang-'+l}>{visitLabels.travelQ[l]}</span>)}</summary>
