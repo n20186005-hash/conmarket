@@ -3,7 +3,7 @@
 // vi/en use Latin scripts only; zh uses Han only; ko uses Hangul only — no cross-script leaks.
 
 export interface L { vi: string; en: string; zh: string; ko: string; }
-export interface Item { n: string; t: L; b: L; }
+export interface Item { n: string; t: L; b: L; href?: string; }
 export interface Section { idx: string; eye: L; title: L; intro?: L; items: Item[]; }
 export interface Faq { q: L; a: L; }
 export interface Rel { slug: string; tag: L; title: L; desc: L; }
@@ -1281,15 +1281,102 @@ export const guides: Guide[] = [
   {
     slug: "lich-trinh-nua-ngay-cho-con-cho-han",
     cat: "F",
-    title: { vi: "Lịch trình nửa ngày Chợ Cồn – Chợ Hàn", en: "Half-day Chợ Cồn – Hàn Market plan", zh: "昆市场–韩市场半日行程", ko: "꼰 시장–한 시장 반나절 일정" },
-    desc: { vi: "Lộ trình nửa ngày kết hợp Chợ Cồn (ăn uống) và Chợ Hàn (mua sắm).", en: "A half-day plan combining Chợ Cồn (food) and Hàn Market (shopping).", zh: "结合昆市场（吃）与韩市场（买）的半日行程。", ko: "꼰 시장(식사)과 한 시장(쇼핑)을 묶은 반나절 일정." },
+    title: {"vi": "Nửa ngày ở Đà Nẵng: Chợ Cồn đến sông Hàn", "en": "Da Nang Half-Day Walk: Con Market to the Han River", "zh": "岘港半日步行｜昆市场、韩市场、大教堂与韩江夜景", "ko": "다낭 반나절 도보 코스｜꼰 시장에서 한강 야경까지"},
+    desc: {"vi": "Đi bộ từ Chợ Cồn qua Chợ Hàn và Nhà thờ Chính tòa, rồi ngắm sông Hàn lên đèn từ đường Bạch Đằng.", "en": "Walk from Con Market to Han Market and Da Nang Cathedral, then watch the Han River light up from Bạch Đằng.", "zh": "从昆市场出发，经韩市场和岘港大教堂，沿白藤街走到韩江西岸看夜景。", "ko": "꼰 시장에서 한 시장과 다낭 대성당을 지나 박당 거리에서 한강 야경을 감상하세요."},
     hero: {
       eye: { vi: "Lộ trình", en: "Itinerary", zh: "行程", ko: "일정" },
-      h1: { vi: "Nửa ngày Chợ Cồn – Chợ Hàn", en: "Half-day Con – Hàn", zh: "半日昆市场–韩市场", ko: "반나절 꼰–한 시장" },
-      intro: { vi: "Buổi sáng ăn uống tại Chợ Cồn, trưa mua sắm tại Chợ Hàn. Khung dưới đây mang tính tham khảo.", en: "Morning food at Con, midday shopping at Hàn. The frame below is a reference.", zh: "上午在昆市场吃，中午在韩市场买。以下为参考框架。", ko: "오전엔 꼰에서 식사, 정오엔 한에서 쇼핑. 아래는 참고 틀." }
+      h1: {"vi": "Nửa ngày ở Đà Nẵng: Chợ Cồn đến sông Hàn", "en": "Da Nang Half-Day Walk: Con Market to the Han River", "zh": "岘港半日步行｜昆市场、韩市场、大教堂与韩江夜景", "ko": "다낭 반나절 도보 코스｜꼰 시장에서 한강 야경까지"},
+      intro: {"vi": "Đi bộ từ Chợ Cồn qua Chợ Hàn và Nhà thờ Chính tòa, rồi ngắm sông Hàn lên đèn từ đường Bạch Đằng.", "en": "Walk from Con Market to Han Market and Da Nang Cathedral, then watch the Han River light up from Bạch Đằng.", "zh": "从昆市场出发，经韩市场和岘港大教堂，沿白藤街走到韩江西岸看夜景。", "ko": "꼰 시장에서 한 시장과 다낭 대성당을 지나 박당 거리에서 한강 야경을 감상하세요."}
     },
     sections: [
-      { idx: "01", eye: { vi: "Nhịp đi", en: "Pacing", zh: "节奏", ko: "호흡" }, title: { vi: "Chia nửa ngày", en: "Split the half-day", zh: "分配半日", ko: "반나절 나누기" },
+      {
+        "idx": "01",
+        "eye": {
+          "vi": "Đi bộ chiều tối",
+          "en": "Afternoon to evening",
+          "zh": "下午到入夜",
+          "ko": "오후부터 저녁까지"
+        },
+        "title": {
+          "vi": "Nửa ngày ở Đà Nẵng: Chợ Cồn đến sông Hàn",
+          "en": "Da Nang Half-Day Walk: Con Market to the Han River",
+          "zh": "岘港半日步行｜昆市场、韩市场、大教堂与韩江夜景",
+          "ko": "다낭 반나절 도보 코스｜꼰 시장에서 한강 야경까지"
+        },
+        "intro": {
+          "vi": "Bắt đầu giữa buổi chiều. Dành khoảng 3–4 giờ kể cả ăn và nghỉ, rồi chỉnh giờ xuất phát theo hoàng hôn.",
+          "en": "Start midafternoon. Allow about three to four hours with food and breaks, and adjust your start to sunset.",
+          "zh": "建议午后出发，连同吃饭和休息预留约 3–4 小时，按当天日落时间前后调整。",
+          "ko": "오후 중반에 출발하세요. 식사와 휴식을 포함해 약 3~4시간을 잡고 일몰에 맞춰 출발 시간을 조정하세요."
+        },
+        "items": [
+          {
+            "n": "01",
+            "t": {
+              "vi": "Chợ Cồn",
+              "en": "Con Market",
+              "zh": "昆市场",
+              "ko": "꼰 시장"
+            },
+            "b": {
+              "vi": "Ăn một món ở khu hàng ăn, rồi ra phía đường Hùng Vương. Dành 45–60 phút nếu muốn xem thêm quầy đồ khô.",
+              "en": "Have a bite in the food hall and leave by Hùng Vương. Allow 45–60 minutes if you also want to browse the dried goods.",
+              "zh": "先在熟食区吃点东西，再从雄王街一侧出市场。想顺道看干货，可留 45–60 分钟。",
+              "ko": "먹거리 구역에서 간단히 먹고 훙브엉 거리 쪽으로 나오세요. 건어물까지 보려면 45~60분을 잡으세요."
+            },
+            "href": "/an-gi-o-cho-con/"
+          },
+          {
+            "n": "02",
+            "t": {
+              "vi": "Chợ Hàn",
+              "en": "Han Market",
+              "zh": "韩市场",
+              "ko": "한 시장"
+            },
+            "b": {
+              "vi": "Đi về phía sông theo đường Hùng Vương, rẽ vào Trần Phú. Xem đặc sản khô ở tầng dưới và quần áo ở tầng trên trước khi đi tiếp.",
+              "en": "Walk toward the river on Hùng Vương, then turn onto Trần Phú. Browse dried foods downstairs and clothing upstairs before continuing.",
+              "zh": "沿雄王街朝韩江走，转入陈富街。先看楼下干货，再上楼看成衣。",
+              "ko": "훙브엉 거리를 따라 강 쪽으로 걷다가 쩐푸 거리로 들어가세요. 아래층 건어물과 위층 의류를 둘러보세요."
+            },
+            "href": "/nearby/han-market/"
+          },
+          {
+            "n": "03",
+            "t": {
+              "vi": "Nhà thờ Chính tòa",
+              "en": "Da Nang Cathedral",
+              "zh": "岘港大教堂",
+              "ko": "다낭 대성당"
+            },
+            "b": {
+              "vi": "Đi tiếp về phía nam trên Trần Phú. Ngắm tháp chuông hồng từ vỉa hè và giữ lối vào thông thoáng trong giờ lễ.",
+              "en": "Continue south on Trần Phú. View the pink bell tower from the pavement and keep the entrance clear around Mass.",
+              "zh": "沿陈富街继续向南。从人行道看粉色钟楼，弥撒前后请给礼拜者留出通道。",
+              "ko": "쩐푸 거리를 따라 남쪽으로 가세요. 인도에서 분홍색 종탑을 보고 미사 전후에는 출입구를 비워 두세요."
+            },
+            "href": "/nearby/danang-cathedral/"
+          },
+          {
+            "n": "04",
+            "t": {
+              "vi": "Sông Hàn và cầu Rồng",
+              "en": "Han River and Dragon Bridge",
+              "zh": "韩江与龙桥",
+              "ko": "한강과 용다리"
+            },
+            "b": {
+              "vi": "Ra đường Bạch Đằng, đi về phía nam dọc bờ tây đến chân cầu Rồng. Lúc lên đèn, đứng trên lối ven sông để lấy cả thân rồng và bóng cầu trên mặt nước. Nếu muốn xem phun lửa và nước, kiểm tra lịch ngày đi trước khi chọn điểm đứng.",
+              "en": "Head to Bạch Đằng and follow the west bank south to Dragon Bridge. After dark, frame the dragon and its reflection from the riverside path. Check the day’s schedule before picking a spot for the fire and water show.",
+              "zh": "走到白藤街，沿韩江西岸向南到龙桥桥头。亮灯后从江边步道拍龙身与倒影。想看喷水喷火，先查当天演出安排再选位置。",
+              "ko": "박당 거리로 나와 서안 산책로를 따라 남쪽 용다리까지 걸으세요. 조명이 켜지면 강변에서 용의 몸체와 물에 비친 모습을 함께 담아 보세요. 불과 물 공연을 보려면 자리를 정하기 전에 당일 일정을 확인하세요."
+            },
+            "href": "/nearby/dragon-bridge/"
+          }
+        ]
+      },
+      { idx: "02", eye: { vi: "Nhịp đi", en: "Pacing", zh: "节奏", ko: "호흡" }, title: { vi: "Lựa chọn buổi sáng: hai chợ", en: "Morning option: the two markets", zh: "上午备选：只逛两座市场", ko: "오전 대안: 두 시장 둘러보기" },
         items: [
           { n: "01", t: { vi: "Sáng", en: "Morning", zh: "上午", ko: "오전" }, b: { vi: "Chợ Cồn: ăn sáng nhẹ, xem khu thực phẩm (khoảng 1,5–2 giờ).", en: "Con Market: light breakfast, food section (about 1.5–2 hours).", zh: "昆市场：轻早餐、看生鲜区（约1.5–2小时）。", ko: "꼰 시장: 가벼운 아침, 식료품 구역(약 1.5~2시간)." } },
           { n: "02", t: { vi: "Trưa", en: "Midday", zh: "中午", ko: "정오" }, b: { vi: "Di chuyển sang Chợ Hàn; nghỉ trưa và bắt đầu mua sắm.", en: "Move to Hàn Market; lunch break then start shopping.", zh: "转往韩市场；午休后开始购物。", ko: "한 시장으로 이동, 점심 후 쇼핑 시작." } },

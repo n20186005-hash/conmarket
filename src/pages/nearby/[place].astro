@@ -91,6 +91,12 @@ const photo = (photos as Record<string,{src:string,artist:string,license?:string
       <a href={group.url}>{languages.map(l => <span class={'lang-'+l}>{labels.link[l]}</span>)}</a>
     </section>
     <section id="related"><h2>{languages.map(l => <span class={'lang-'+l}>{labels.more[l]}</span>)}</h2>
+      {['han-market','danang-cathedral','dragon-bridge','han-river-bridge','apec-park'].includes(place.slug) && (
+        <p><a href="/lich-trinh-nua-ngay-cho-con-cho-han/">{languages.map(l => <span class={'lang-'+l}>{{
+          vi:'Nửa ngày từ Chợ Cồn đến sông Hàn', en:'Half-day walk from Con Market to the Han River',
+          zh:'昆市场到韩江夜景半日步行路线', ko:'꼰 시장에서 한강까지 반나절 도보 코스',
+        }[l]}</span>)}</a></p>
+      )}
       <ul>{related.map(p => <li><a href={'/nearby/'+p.slug+'/'}>{languages.map(l => <span class={'lang-'+l}>{p.names[l]}</span>)}</a></li>)}</ul>
     </section>
   </main><SiteFooter />

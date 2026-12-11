@@ -69,6 +69,7 @@ const destination = nearby.find(place => place.slug === guideDestinations[g.slug
                 <article class="field-card">
                   <span class="card-number">{it.n}</span>
                   <h3><span class="lang-vi">{it.t.vi}</span><span class="lang-en">{it.t.en}</span><span class="lang-zh">{it.t.zh}</span><span class="lang-ko">{it.t.ko}</span></h3>
+                  {it.href && <p><a href={it.href}>{languages.map(l => <span class={'lang-'+l}>{visitLabels.details[l]} · {it.t[l]}</span>)}</a></p>}
                   <p class="lang-vi">{it.b.vi}</p><p class="lang-en">{it.b.en}</p><p class="lang-zh">{it.b.zh}</p><p class="lang-ko">{it.b.ko}</p>
                 </article>
               ))}
