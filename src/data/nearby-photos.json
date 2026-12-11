@@ -243,5 +243,194 @@
     "source": "https://nld.com.vn/lam-moc-thu-cong-phuc-hoi-nghe-truyen-thong-196251215095329043.htm",
     "width": 640,
     "height": 427
+  },
+  "dong-duong-gallery": {
+    "src": "/nearby/dong-duong-gallery.webp",
+    "artist": "toquoc.vn",
+    "source": "https://toquoc.vn/gia-tri-dac-biet-cua-nen-van-hoa-champa-qua-dai-tho-dong-duong-20181115095057452.htm",
+    "width": 850,
+    "height": 487
+  },
+  "tra-kieu-gallery": {
+    "src": "/nearby/tra-kieu-gallery.webp",
+    "artist": "vietnamnews.vn",
+    "source": "https://vietnamnews.vn/sunday/features/416014/cham-museum-gets-breath-of-fresh-air.html",
+    "width": 680,
+    "height": 450
+  },
+  "my-son-gallery": {
+    "src": "/nearby/my-son-gallery.webp",
+    "artist": "bvhttdl.gov.vn",
+    "source": "https://bvhttdl.gov.vn/can-canh-9-bao-vat-quoc-gia-tai-bao-tang-dieu-khac-cham-da-nang-20240307150538521.htm",
+    "width": 850,
+    "height": 581
+  },
+  "huyen-khong": {
+    "src": "/nearby/huyen-khong.webp",
+    "artist": "mia.vn",
+    "source": "https://mia.vn/cam-nang-du-lich/thuy-son-ngu-hanh-son-da-nang-17862",
+    "width": 800,
+    "height": 535
+  },
+  "am-phu": {
+    "src": "/nearby/am-phu.webp",
+    "artist": "dantri.com.vn",
+    "source": "https://dantri.com.vn/du-lich/kham-pha-dong-am-phu-co-mot-khong-hai-o-da-nang-20221107201915673.htm",
+    "width": 850,
+    "height": 567
+  },
+  "thuy-son": {
+    "src": "/nearby/thuy-son.webp",
+    "artist": "znews.vn",
+    "source": "https://znews.vn/ngon-nui-dep-nhat-ngu-hanh-son-nhin-tu-bau-troi-post558889.html",
+    "width": 660,
+    "height": 440
+  },
+  "tang-chon": {
+    "src": "/nearby/tang-chon.webp",
+    "artist": "dulichviet.net.vn",
+    "source": "https://dulichviet.net.vn/thong-tin-ve-dong-tang-chon-da-nang.html",
+    "width": 600,
+    "height": 400
+  },
+  "linh-ung-thuy-son": {
+    "src": "/nearby/linh-ung-thuy-son.webp",
+    "artist": "maikatours.com",
+    "source": "https://maikatours.com/marble-mountains-in-da-nang-and-what-to-explore/",
+    "width": 696,
+    "height": 464
+  },
+  "hoa-nghiem": {
+    "src": "/nearby/hoa-nghiem.webp",
+    "artist": "Minube",
+    "source": "https://www.minube.net/place/hoa-nghiem-cave--a666271",
+    "width": 475,
+    "height": 700
+  },
+  "tam-thai": {
+    "src": "/nearby/tam-thai.webp",
+    "artist": "sovaba.travel",
+    "source": "https://sovaba.travel/blog/bai-viet-tong-quan-ve-nui-ngu-hanh-son",
+    "width": 850,
+    "height": 566
+  },
+  "my-khe": {
+    "src": "/nearby/my-khe.webp",
+    "artist": "bablocal.com",
+    "source": "https://bablocal.com/post/bien-my-khe-da-nang-ban-giao-huong-mua-he-giua-thanh-pho-bien-dang-song?lang=en",
+    "width": 850,
+    "height": 466
+  },
+  "pham-van-dong": {
+    "src": "/nearby/pham-van-dong.webp",
+    "artist": "excursionmania.com.tr",
+    "source": "https://excursionmania.com.tr/ttd/1524/pham-van-dong-plaji-blg1524",
+    "width": 850,
+    "height": 638
+  },
+  "bac-my-an": {
+    "src": "/nearby/bac-my-an.webp",
+    "artist": "noithatkendesign.vn",
+    "source": "https://noithatkendesign.vn/su-giao-thoa-giua-phong-cach-viet-va-kien-truc-thuoc-dia-phap-tai-furama-resort-da-nang.html",
+    "width": 850,
+    "height": 566
+  },
+  "vong-hai-dai": {
+    "src": "/nearby/vong-hai-dai.webp",
+    "artist": "cattour.vn",
+    "source": "https://cattour.vn/blog/dia-diem-check-in-song-ao-moi-va-hot-nhat-tai-da-nang-834.html",
+    "width": 700,
+    "height": 700
+  },
+  "chaozhou-hall": {
+    "src": "/nearby/chaozhou-hall.webp",
+    "artist": "xanhsm.com",
+    "source": "https://www.xanhsm.com/news/hoi-quan-trieu-chau",
+    "width": 850,
+    "height": 638
+  },
+  "fujian-hall": {
+    "src": "/nearby/fujian-hall.webp",
+    "artist": "vietnamairlines.com",
+    "source": "https://www.vietnamairlines.com/mo/en/useful-information/travel-guide/pho-di-bo-hoi-an",
+    "width": 850,
+    "height": 567
+  },
+  "cantonese-hall": {
+    "src": "/nearby/cantonese-hall.webp",
+    "artist": "mia.vn",
+    "source": "https://mia.vn/cam-nang-du-lich/hoi-quan-quang-dong-hoi-an-diem-dung-chan-nhat-dinh-phai-ghe-180",
+    "width": 700,
+    "height": 700
+  },
+  "quan-cong": {
+    "src": "/nearby/quan-cong.webp",
+    "artist": "vinpearl.com",
+    "source": "https://vinpearl.com/en/quan-cong-temple-an-unmissable-holy-shrine-in-hoi-an-old-town",
+    "width": 700,
+    "height": 525
+  },
+  "duc-an": {
+    "src": "/nearby/duc-an.webp",
+    "artist": "danangtravelcar.com.vn",
+    "source": "https://danangtravelcar.com.vn/nha-co-duc-an-hoi-an/",
+    "width": 700,
+    "height": 467
+  },
+  "phung-hung": {
+    "src": "/nearby/phung-hung.webp",
+    "artist": "eva.vn",
+    "source": "https://eva.vn/di-dau-xem-gi/doc-dao-nha-co-244-tuoi-hut-khach-bac-nhat-hoi-an-c40a619132.html",
+    "width": 850,
+    "height": 567
+  },
+  "tan-ky": {
+    "src": "/nearby/tan-ky.webp",
+    "artist": "motorvina.com",
+    "source": "https://motorvina.com/en/travel-inspiration/detail/hoi-an-s-best-kept-secrets-revealed-by-motorbike-rental",
+    "width": 850,
+    "height": 638
+  },
+  "sa-huynh": {
+    "src": "/nearby/sa-huynh.webp",
+    "artist": "tatinta.com",
+    "source": "https://tatinta.com/en/diem-den/bao-tang-van-hoa-sa-huynh/8234",
+    "width": 850,
+    "height": 446
+  },
+  "tran-chapel": {
+    "src": "/nearby/tran-chapel.webp",
+    "artist": "evivatour.com",
+    "source": "https://evivatour.com/tran-family-chapel-in-hoian-vietnam/",
+    "width": 850,
+    "height": 480
+  },
+  "cam-pho": {
+    "src": "/nearby/cam-pho.webp",
+    "artist": "vietnamnet.vn",
+    "source": "https://vietnamnet.vn/chiem-nguong-ngoi-dinh-500-tuoi-doc-dao-bac-nhat-hoi-an-2419889.html",
+    "width": 850,
+    "height": 445
+  },
+  "folk-culture": {
+    "src": "/nearby/folk-culture.webp",
+    "artist": "sayhellovietnam.com",
+    "source": "https://sayhellovietnam.com/hoi-an-folklore-museum-the-place-to-keep-the-traditional-values/",
+    "width": 850,
+    "height": 638
+  },
+  "thap-mam-gallery": {
+    "src": "/nearby/thap-mam-gallery.webp",
+    "artist": "danangfantasticity.com",
+    "source": "https://danangfantasticity.com/en/danang-museum-of-cham-sculpture/thap-mam-gallery",
+    "width": 850,
+    "height": 567
+  },
+  "vong-giang-dai": {
+    "src": "/nearby/vong-giang-dai.webp",
+    "artist": "danangbest.com",
+    "source": "https://danangbest.com/kham-pha-ve-dep-thien-nhien-tai-vong-giang-dai-ngu-hanh-son.html",
+    "width": 750,
+    "height": 513
   }
 }
