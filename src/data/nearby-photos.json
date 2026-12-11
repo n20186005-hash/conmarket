@@ -26,5 +26,222 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Museum_of_Trade_Ceramics,_2020-01_CN-02.jpg"
+  },
+  "han-market": {
+    "src": "/nearby/han-market.webp",
+    "artist": "traveloka.com",
+    "source": "https://www.traveloka.com/en-en/explore/destination/what-to-do-in-da-nang-acc/250629",
+    "width": 814,
+    "height": 600
+  },
+  "danang-cathedral": {
+    "src": "/nearby/danang-cathedral.webp",
+    "artist": "worldmatetravel.com",
+    "source": "https://worldmatetravel.com/travel-guide/discover-da-nang-the-ultimate-travel-guide",
+    "width": 1100,
+    "height": 733
+  },
+  "da-nang-museum": {
+    "src": "/nearby/da-nang-museum.webp",
+    "artist": "vietnam.vn",
+    "source": "https://www.vietnam.vn/en/hao-huc-trai-nghiem-cac-khong-gian-mo-tai-bao-tang-da-nang",
+    "width": 1000,
+    "height": 750
+  },
+  "fine-arts-museum": {
+    "src": "/nearby/fine-arts-museum.webp",
+    "artist": "wondertour.vn",
+    "source": "https://wondertour.vn/blog/bao-tang-my-thuat-da-nang",
+    "width": 1100,
+    "height": 733
+  },
+  "dien-hai-citadel": {
+    "src": "/nearby/dien-hai-citadel.webp",
+    "artist": "tuoitre.vn",
+    "source": "https://tuoitre.vn/noi-luu-dau-nguyen-tri-phuong-thanh-di-tich-quoc-gia-dac-biet-20180329101852113.htm",
+    "width": 700,
+    "height": 700
+  },
+  "phap-lam-pagoda": {
+    "src": "/nearby/phap-lam-pagoda.webp",
+    "artist": "vov4.vov.vn",
+    "source": "https://vov4.vov.vn/cotu/luot-la-lay-lang-pa-xul-du-lich-qua-radio/chua-phap-lam-da-nang-499312.vov4",
+    "width": 1100,
+    "height": 729
+  },
+  "cao-dai-temple": {
+    "src": "/nearby/cao-dai-temple.webp",
+    "artist": "informaticsview.com",
+    "source": "https://www.informaticsview.com/news/articleView.html?idxno=335",
+    "width": 1080,
+    "height": 720
+  },
+  "ho-chi-minh-museum": {
+    "src": "/nearby/ho-chi-minh-museum.webp",
+    "artist": "danangwander.com",
+    "source": "https://danangwander.com/en/diem-den/kham-pha-bao-tang-ho-chi-minh-o-da-nang-di-san-lich-su-day-an-tuong-en/",
+    "width": 1100,
+    "height": 770
+  },
+  "dragon-bridge": {
+    "src": "/nearby/dragon-bridge.webp",
+    "artist": "tripadvisor.co.uk",
+    "source": "https://www.tripadvisor.co.uk/Attraction_Review-g298085-d30236348-Reviews-Dragon_Tourist_Da_Nang-Da_Nang.html",
+    "width": 1100,
+    "height": 795
+  },
+  "han-river-bridge": {
+    "src": "/nearby/han-river-bridge.webp",
+    "artist": "wanderon.in",
+    "source": "https://wanderon.in/blogs/bridges-in-vietnam",
+    "width": 768,
+    "height": 528
+  },
+  "tran-thi-ly-bridge": {
+    "src": "/nearby/tran-thi-ly-bridge.webp",
+    "artist": "bridgeinfo.net",
+    "source": "https://www.bridgeinfo.net/bridge/index.php?ID=206",
+    "width": 1100,
+    "height": 733
+  },
+  "thuan-phuoc-bridge": {
+    "src": "/nearby/thuan-phuoc-bridge.webp",
+    "artist": "visavietnam.net.vn",
+    "source": "https://visavietnam.net.vn/travel-news/a-journey-on-son-tra-peninsula-da-nang-city.html",
+    "width": 800,
+    "height": 600
+  },
+  "love-bridge": {
+    "src": "/nearby/love-bridge.webp",
+    "artist": "jetsettingfools.com",
+    "source": "https://jetsettingfools.com/things-to-do-in-da-nang-vietnam/",
+    "width": 1024,
+    "height": 683
+  },
+  "apec-park": {
+    "src": "/nearby/apec-park.webp",
+    "artist": "wanderon.in",
+    "source": "https://wanderon.in/blogs/places-to-visit-in-da-nang-vietnam",
+    "width": 1024,
+    "height": 683
+  },
+  "son-tra-night-market": {
+    "src": "/nearby/son-tra-night-market.webp",
+    "artist": "vinpearl.com",
+    "source": "https://vinpearl.com/en/da-nang-local-market",
+    "width": 841,
+    "height": 534
+  },
+  "east-sea-park": {
+    "src": "/nearby/east-sea-park.webp",
+    "artist": "justfly.vn",
+    "source": "https://justfly.vn/attractions/vietnam/da-nang/cong-vien-bien-dong",
+    "width": 1100,
+    "height": 733
+  },
+  "linh-ung-son-tra": {
+    "src": "/nearby/linh-ung-son-tra.webp",
+    "artist": "expedia.com.sg",
+    "source": "https://www.expedia.com.sg/things-to-do/marble-mountain-linh-ung-pagoda-hoi-an-tour-from-danang.a45992978.activity-details",
+    "width": 848,
+    "height": 565
+  },
+  "dong-dinh-museum": {
+    "src": "/nearby/dong-dinh-museum.webp",
+    "artist": "vntrip.vn",
+    "source": "https://www.vntrip.vn/cam-nang/tham-bao-tang-dong-dinh-dia-diem-du-lich-da-nang-73",
+    "width": 652,
+    "height": 470
+  },
+  "ban-co-peak": {
+    "src": "/nearby/ban-co-peak.webp",
+    "artist": "sunparadiseland.com",
+    "source": "https://sunparadiseland.com/en/tin-tuc/a-z-guide-to-visiting-son-tra-peninsula-for-tet-2026-16231",
+    "width": 1100,
+    "height": 734
+  },
+  "son-tra-banyan": {
+    "src": "/nearby/son-tra-banyan.webp",
+    "artist": "afamily.vn",
+    "source": "https://afamily.vn/chuyen-ve-cay-da-di-san-nghin-nam-tuoi-o-da-nang-ngon-hai-dang-linh-thieng-ngu-giua-ban-dao-son-tra-20220605122404647.chn",
+    "width": 1024,
+    "height": 768
+  },
+  "nam-o-reef": {
+    "src": "/nearby/nam-o-reef.webp",
+    "artist": "vtcnews.vn",
+    "source": "https://vtcnews.vn/ngam-6-dia-diem-check-in-dep-hoang-so-o-da-nang-ar762517.html",
+    "width": 720,
+    "height": 404
+  },
+  "hai-van-gate": {
+    "src": "/nearby/hai-van-gate.webp",
+    "artist": "en.vietnamplus.vn",
+    "source": "https://en.vietnamplus.vn/hai-van-gate-rises-again-atop-vietnams-most-beautiful-mountain-pass-post321674.vnp",
+    "width": 1000,
+    "height": 632
+  },
+  "ba-na-hills": {
+    "src": "/nearby/ba-na-hills.webp",
+    "artist": "traveloka.com",
+    "source": "https://www.traveloka.com/vi-vn/explore/destination/bo-tui-ngay-top-10-dia-diem-tham-quan-da-nang-vo-cung-hap-dan-nay/109213",
+    "width": 1100,
+    "height": 712
+  },
+  "than-tai-hot-springs": {
+    "src": "/nearby/than-tai-hot-springs.webp",
+    "artist": "mia.vn",
+    "source": "https://mia.vn/cam-nang-du-lich/nui-than-tai-da-nang-16358",
+    "width": 1100,
+    "height": 733
+  },
+  "an-bang-beach": {
+    "src": "/nearby/an-bang-beach.webp",
+    "artist": "znews.vn",
+    "source": "https://znews.vn/bien-an-bang-hoi-an-xanh-ngat-nhin-tu-camera-bay-post535250.html",
+    "width": 660,
+    "height": 440
+  },
+  "tra-que-village": {
+    "src": "/nearby/tra-que-village.webp",
+    "artist": "vietnamtourism.vn",
+    "source": "https://vietnamtourism.vn/index.php/tourism/items/2584",
+    "width": 1000,
+    "height": 667
+  },
+  "thanh-ha-pottery-village": {
+    "src": "/nearby/thanh-ha-pottery-village.webp",
+    "artist": "hoiancreativecity.com",
+    "source": "https://hoiancreativecity.com/en/thanh-ha-pottery-village-honored-with-the-2025-best-community-based-tourism-destination-award",
+    "width": 1100,
+    "height": 733
+  },
+  "bay-mau-coconut-forest": {
+    "src": "/nearby/bay-mau-coconut-forest.webp",
+    "artist": "baophutho.vn",
+    "source": "https://baophutho.vn/cheo-thuyen-thung-o-rung-dua-bay-mau-210348.htm",
+    "width": 1080,
+    "height": 720
+  },
+  "my-son-sanctuary": {
+    "src": "/nearby/my-son-sanctuary.webp",
+    "artist": "thietkeindephanoi.vn",
+    "source": "https://thietkeindephanoi.vn/10-di-san-the-gioi-tai-viet-nam-tu-hao-duoc-unesco-cong-nhan",
+    "width": 1100,
+    "height": 733
+  },
+  "buddhist-culture-museum": {
+    "src": "/nearby/buddhist-culture-museum.webp",
+    "artist": "dantri.com.vn",
+    "source": "https://dantri.com.vn/van-hoa/chiem-nguong-tinh-hoa-co-vat-phat-giao-o-da-nang-20151215082857407.htm",
+    "width": 800,
+    "height": 515
+  },
+  "kim-bong-carpentry-village": {
+    "src": "/nearby/kim-bong-carpentry-village.webp",
+    "artist": "nld.com.vn",
+    "source": "https://nld.com.vn/lam-moc-thu-cong-phuc-hoi-nghe-truyen-thong-196251215095329043.htm",
+    "width": 640,
+    "height": 427
   }
 }

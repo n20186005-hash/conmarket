@@ -6,6 +6,9 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import LanguageSwitch from "../components/LanguageSwitch.astro";
 import SiteFooter from "../components/SiteFooter.astro";
 import TransportGuide from "../components/TransportGuide.astro";
+import nearby from "../data/nearby.json";
+import { guideDestinations } from "../data/nearby-facts";
+import { languages, visitLabels } from "../data/nearby-copy";
 import { guides, type Guide } from "../data/guides";
 
 export function getStaticPaths() {
@@ -13,6 +16,7 @@ export function getStaticPaths() {
 }
 const { g } = Astro.props as { g: Guide };
 const sectionCount = g.sections.length;
+const destination = nearby.find(place => place.slug === guideDestinations[g.slug]);
 ---
 <BaseLayout
   title={g.title.vi} description={g.desc.vi}
@@ -36,6 +40,9 @@ const sectionCount = g.sections.length;
       <p class="intro-text">
         <span class="lang-vi">{g.hero.intro.vi}</span><span class="lang-en">{g.hero.intro.en}</span><span class="lang-zh">{g.hero.intro.zh}</span><span class="lang-ko">{g.hero.intro.ko}</span>
       </p>
+      {destination && <p><a class="guide-back" href={'/nearby/'+destination.slug+'/'}>{languages.map(l =>
+        <span class={'lang-'+l}>{visitLabels.details[l]} · {destination.names[l]}</span>
+      )}</a></p>}
       <a class="guide-back" href="/"><span class="lang-vi">← Trở về hướng dẫn chính</span><span class="lang-en">← Return to main guide</span><span class="lang-zh">← 返回主指南</span><span class="lang-ko">← 메인 가이드로</span></a>
     </div>
   </header>

@@ -45,3 +45,65 @@ export const groups = {
  url:'https://www.hoianworldheritage.org.vn/en/news/Useful-Information/hoi-an-tourism-information-735.hwh',authority:'https://hoianheritage.net/en/about/Functions-And-Duties-6.html'
  }
 };
+
+const tourism = 'https://danangfantasticity.com/en/';
+const peninsula = 'https://sontra.danang.vn/index.php/quan-ly-va-khai-thac-du-lich-son-tra/';
+function group(title: ReturnType<typeof line>, about: ReturnType<typeof line>, route: ReturnType<typeof line>, advice: ReturnType<typeof line>, url = tourism) {
+  return {title, about, route, advice, url, authority: url};
+}
+
+export const nearbyGroups = {
+  ...groups,
+  city: group(
+    line('Chợ và di sản Hải Châu','Markets and heritage in Hải Châu','海洲市场与历史建筑','하이쩌우 시장과 역사 유산'),
+    line('Những phố lâu đời ở bờ tây sông Hàn nối các chợ, bảo tàng và nơi thờ tự.','The older streets on the west bank link markets, museums and places of worship.','韩江西岸的老街串起市场、博物馆与宗教场所。','한강 서안의 오래된 거리가 시장과 박물관, 예배 장소를 잇습니다.'),
+    line('Ra chợ từ đường Hùng Vương. Đi bộ tới các điểm cùng khu phố, hoặc đặt taxi tới đường Duy Tân.','Leave the market via Hùng Vương. Walk to stops in the same neighbourhood or take a taxi for Duy Tân.','从雄王街出市场。同街区景点可步行，去维新街可打车。','훙브엉 거리로 시장을 나와 같은 동네는 걷고 주이떤 거리는 택시를 이용하세요.'),
+    line('Dành buổi sáng cho chợ và phố, rồi chọn một điểm trong nhà lúc nắng gắt.','Spend the morning in the markets and streets, then choose an indoor stop for the hottest hours.','早上逛市场和街巷，最热的时候安排室内景点。','오전에는 시장과 거리를 보고 가장 더운 시간에는 실내 명소를 고르세요.'),
+  ),
+  river: group(
+    line('Hai bờ sông Hàn','Both banks of the Han River','韩江两岸','한강 양쪽 강변'),
+    line('Các cầu nối bờ Bạch Đằng và Trần Hưng Đạo. Công viên và lối đi ven sông là các điểm dừng trên tuyến.','The bridges connect the Bạch Đằng and Trần Hưng Đạo banks. Parks and waterfront paths provide stops along the route.','几座桥连起白藤街与陈兴道街两岸，沿途有河滨步道与公园可以停留。','다리는 박당과 쩐흥다오 강변을 잇고 공원과 산책로는 중간에 쉬어 가기 좋습니다.'),
+    line('Từ chợ ra Bạch Đằng. Với điểm ở bờ đông, đặt xe đến đúng lối vào bên kia sông.','Head to Bạch Đằng from the market. For stops on the east bank, select the visitor entrance across the river as your drop-off.','从市场到白藤街，去东岸景点时把江对岸的游客入口设为落客点。','시장에서 박당 거리로 가세요. 동안 명소는 강 건너 방문객 입구에서 내리세요.'),
+    line('Dùng lối ven sông và các điểm sang đường. Dừng ngoài luồng xe khi chụp ảnh.','Use waterfront paths and crossings. Step clear of traffic to take photos.','沿江边步道行走，从行人过街点过马路。在车流以外的位置拍照。','강변 산책로와 횡단보도를 이용하고 촬영할 때는 차도에서 벗어나세요.'),
+    tourism + 'hint-where-should-we-go-in-da-nang-at-night',
+  ),
+  peninsula: group(
+    line('Bán đảo Sơn Trà','Sơn Trà Peninsula','山茶半岛','선짜 반도'),
+    line('Đường Hoàng Sa nối các điểm ven biển với đường lên sườn núi.','Hoàng Sa road links coastal stops with the roads up the hillside.','黄沙路连接海边景点和上山道路。','호앙사 도로가 해안 명소와 산비탈로 오르는 길을 잇습니다.'),
+    line('Đi xe qua sông Hàn và theo đường Hoàng Sa. Hỏi tại chốt về tuyến và phương tiện được phép trước khi lên núi.','Cross the Han River by vehicle and follow Hoàng Sa. Ask at the checkpoint about permitted routes and vehicles before heading uphill.','乘车过韩江后沿黄沙路行驶。上山前在检查站确认允许通行的路线和车辆。','차량으로 한강을 건너 호앙사 도로를 따라가세요. 올라가기 전에 통제소에서 허용 노선과 차량을 확인하세요.'),
+    line('Chỉ đi trên tuyến mở cho khách, xuống núi khi tầm nhìn giảm và không cho khỉ ăn.','Stay on open visitor routes, go back down when visibility drops and keep food away from monkeys.','沿对游客开放的路线游览，能见度下降时下山，请勿喂猴。','개방된 방문객 노선만 이용하고 시야가 나빠지면 내려오세요. 원숭이에게 먹이를 주지 마세요.'),
+    peninsula,
+  ),
+  bay: group(
+    line('Vịnh Đà Nẵng và vùng núi phía tây','Da Nang Bay and the western hills','岘港湾与西部山区','다낭만과 서쪽 산지'),
+    line('Từ trung tâm có thể đi riêng đến bờ vịnh, đèo Hải Vân hoặc vùng núi phía tây.','Separate trips from the centre reach the bay shore, Hải Vân Pass and the western hills.','从市中心可分别前往海湾岸边、海云关或西部山区。','도심에서 만의 해안, 하이반 고개 또는 서쪽 산지로 각각 다녀올 수 있습니다.'),
+    line('Đặt xe đến đúng điểm trên bản đồ và hẹn giờ đón về. Chừa thêm thời gian cho đường đèo.','Book a ride to the named map destination and arrange your return pick-up. Allow extra time on pass roads.','按地图地点约车，并先约好返程接车时间。走盘山公路时多留时间。','지도에 표시된 목적지까지 차량을 예약하고 돌아올 픽업 시간을 정하세요. 고갯길에는 시간을 더 잡으세요.'),
+    line('Xem thời tiết trước chuyến đi. Mỗi buổi chọn một điểm chính để có thời gian đi và về.','Check the weather before leaving and choose one main stop per half-day to allow for the return trip.','出发前查天气，每半天挑一个主要景点，给往返留足时间。','출발 전에 날씨를 확인하고 왕복 시간을 고려해 반나절에 주요 명소 한 곳을 고르세요.'),
+  ),
+  satellite: group(
+    line('Làng nghề và biển quanh Hội An','Craft villages and beaches around Hội An','会安周边村落与海滩','호이안 주변 공예 마을과 해변'),
+    line('Làng nghề, bờ biển và vùng dừa nước nằm ngoài lõi phố cổ Hội An.','Craft villages, the coast and nipa waterways lie outside the old-town core.','手工艺村、海岸与水椰林在会安古城核心区以外。','공예 마을과 해안, 니파야자 수로는 호이안 구시가지 밖에 있습니다.'),
+    line('Đi xe trực tiếp đến điểm đã chọn. Từ phố cổ, chọn xe cho đoạn cuối hoặc đạp xe trên đường làng phù hợp.','Ride directly to your destination. From the old town, book the final leg or cycle where the village roads suit it.','从岘港乘车直达，从古城出发则可约车走最后一段，或在合适的村道骑行。','목적지까지 차량으로 이동하세요. 구시가지에서는 마지막 구간에 차량을 이용하거나 적합한 마을길에서 자전거를 타세요.'),
+    line('Hỏi giá và phạm vi tham quan tại điểm đón trước khi đặt hoạt động.','Ask about the price and what is included at reception before booking an activity.','预约体验前先在接待点问清价格与包含项目。','체험을 예약하기 전에 안내소에서 가격과 포함 항목을 물어보세요.'),
+    'https://www.hoianworldheritage.org.vn/en/',
+  ),
+};
+
+export const visitLabels = {
+  basics: line('Thông tin tham quan','Visitor information','游览基本信息','방문 기본 정보'),
+  address: line('Địa chỉ','Address','地址','주소'),
+  management: line('Đơn vị phụ trách','Management','管理主体','관리 주체'),
+  hours: line('Giờ mở cửa','Opening hours','开放时间','운영 시간'),
+  admission: line('Vé tham quan','Admission','门票','입장료'),
+  check: line('Xem thông tin tại điểm','Check the venue information','查看景点公告','현장 안내 보기'),
+  travel: line('Chỉ đường từ Chợ Cồn','Directions from Con Market','从昆市场导航','꼰 시장에서 길 찾기'),
+  route: line('Lộ trình gợi ý','Suggested route','推荐游览路线','추천 관람 동선'),
+  reviews: line('Điểm số và nhận xét của khách','Visitor ratings and reviews','游客评分与评价','방문객 평점과 후기'),
+  checked: line('Tra cứu ngày','Accessed','查询日期','확인 날짜'),
+  reviewLink: line('Đọc nhận xét trên Google Maps','Read reviews on Google Maps','在 Google 地图查看评价','Google 지도에서 후기 보기'),
+  details: line('Xem hướng dẫn tham quan','Read the visitor guide','查看景点详情','명소 방문 안내 보기'),
+  where: line('Điểm tham quan nằm ở đâu?','Where is the visitor entrance?','景点位置在哪里？','명소 위치는 어디인가요?'),
+  price: line('Xem giờ và vé ở đâu?','Where can I check hours and tickets?','在哪里查开放时间和门票？','운영 시간과 입장료는 어디에서 확인하나요?'),
+  travelQ: line('Đi từ Chợ Cồn thế nào?','How do I get there from Con Market?','从昆市场怎么去？','꼰 시장에서 어떻게 가나요?'),
+  onward: line('Có thể kết hợp với những điểm nào?','What else can I visit on the same outing?','同一趟行程还能去哪？','같은 여정에 어디를 더 들를 수 있나요?'),
+};

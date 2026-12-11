@@ -525,5 +525,532 @@
       "zh": "从廊桥继续向西到村亭，先看用于社区活动的开阔前庭，再沿门洞望向主殿。",
       "ko": "일본인 다리에서 서쪽으로 걸어 마을 회관을 찾아가세요. 공동 행사를 위한 넓은 앞마당과 사당으로 향하는 문을 살펴보세요."
     }
+  },
+  {
+    "slug": "han-market",
+    "group": "city",
+    "names": {
+      "vi": "Chợ Hàn",
+      "en": "Han Market",
+      "zh": "韩市场",
+      "ko": "한 시장"
+    },
+    "address": "119 Trần Phú, Đà Nẵng",
+    "guide": {
+      "vi": "Đi từ cửa Trần Phú qua các quầy đặc sản khô, rồi lên tầng trên để xem vải và quần áo. Hỏi giá theo cân trước khi chọn quà.",
+      "en": "Enter from Trần Phú, browse the dried-food stalls, then head upstairs for fabric and clothing. Ask for the price by weight before choosing gifts.",
+      "zh": "从陈富街进场，先看干货柜台，再上楼看布料与成衣。买伴手礼前先问清按重量计价的方式。",
+      "ko": "쩐푸 거리 입구로 들어가 건어물 매대를 보고 위층의 원단과 의류를 둘러보세요. 선물을 고르기 전에 무게당 가격을 물어보세요."
+    }
+  },
+  {
+    "slug": "danang-cathedral",
+    "group": "city",
+    "names": {
+      "vi": "Nhà thờ Chính tòa Đà Nẵng",
+      "en": "Da Nang Cathedral",
+      "zh": "岘港大教堂",
+      "ko": "다낭 대성당"
+    },
+    "address": "156 Trần Phú, Đà Nẵng",
+    "guide": {
+      "vi": "Từ vỉa hè Trần Phú nhìn lên tháp chuông màu hồng và con gà trên đỉnh. Giữ lối vào thông thoáng trước giờ lễ.",
+      "en": "From the Trần Phú pavement, look up at the pink bell tower and the rooster on its spire. Leave the doorway clear around Mass.",
+      "zh": "在陈富街人行道仰看粉色钟塔和塔顶的公鸡。弥撒前把入口留给来做礼拜的人。",
+      "ko": "쩐푸 거리 인도에서 분홍빛 종탑과 꼭대기의 수탉을 올려다보세요. 미사 전에는 출입구를 비워 두세요."
+    }
+  },
+  {
+    "slug": "da-nang-museum",
+    "group": "city",
+    "names": {
+      "vi": "Bảo tàng Đà Nẵng",
+      "en": "Da Nang Museum",
+      "zh": "岘港博物馆",
+      "ko": "다낭 박물관"
+    },
+    "address": "31 Trần Phú, Đà Nẵng",
+    "guide": {
+      "vi": "Vào cơ sở Bạch Đằng để xem câu chuyện thành phố từ cảng biển đến đô thị hiện đại. Đọc bản đồ và ảnh tư liệu trước khi chuyển sang hiện vật.",
+      "en": "Use the Bạch Đằng entrance to follow the story of Da Nang from seaport to modern city. Start with maps and archival photographs, then move on to the objects.",
+      "zh": "从白藤街进入新馆，看岘港如何从海港发展为现代城市。先读地图和档案照片，再看实物展品。",
+      "ko": "박당 거리 입구에서 항구가 현대 도시로 성장한 과정을 따라가 보세요. 지도와 기록 사진을 먼저 보고 실물 전시품으로 이동하세요."
+    }
+  },
+  {
+    "slug": "fine-arts-museum",
+    "group": "city",
+    "names": {
+      "vi": "Bảo tàng Mỹ thuật Đà Nẵng",
+      "en": "Da Nang Fine Arts Museum",
+      "zh": "岘港美术博物馆",
+      "ko": "다낭 미술관"
+    },
+    "address": "78 Lê Duẩn, Đà Nẵng",
+    "guide": {
+      "vi": "Chọn một tầng để xem kỹ tranh sơn mài và tác phẩm của nghệ sĩ miền Trung. Đổi góc nhìn để thấy ánh sáng thay đổi trên bề mặt sơn.",
+      "en": "Give one floor your full attention for lacquer painting and work by central Vietnamese artists. Change your viewing angle to see the light shift on the lacquer.",
+      "zh": "挑一层细看越南中部艺术家的漆画与其他作品，稍换角度观察漆面如何反光。",
+      "ko": "한 층을 골라 베트남 중부 작가들의 옻칠 그림과 작품을 천천히 보세요. 보는 각도를 바꾸면 칠 표면의 빛이 달라집니다."
+    }
+  },
+  {
+    "slug": "dien-hai-citadel",
+    "group": "city",
+    "names": {
+      "vi": "Thành Điện Hải",
+      "en": "Điện Hải Citadel",
+      "zh": "奠海城遗址",
+      "ko": "디엔하이 성채"
+    },
+    "address": "24 Trần Phú, Đà Nẵng",
+    "guide": {
+      "vi": "Đi theo chân tường gạch để thấy hào và bố cục phòng thủ của thành. Dừng trước tượng Nguyễn Tri Phương để nối di tích với cuộc kháng chiến năm 1858.",
+      "en": "Follow the brick wall to see the moat and defensive layout. Pause at the Nguyễn Tri Phương statue to place the fort in the resistance of 1858.",
+      "zh": "沿砖墙看护城壕与防御布局，在阮知方塑像前了解遗址与 1858 年抵抗战的关系。",
+      "ko": "벽돌 성벽을 따라 해자와 방어 구조를 보고 응우옌찌프엉 동상 앞에서 1858년 항전과의 관계를 살펴보세요."
+    }
+  },
+  {
+    "slug": "phap-lam-pagoda",
+    "group": "city",
+    "names": {
+      "vi": "Chùa Pháp Lâm",
+      "en": "Pháp Lâm Pagoda",
+      "zh": "法林寺",
+      "ko": "팝람 사원"
+    },
+    "address": "574 Ông Ích Khiêm, Đà Nẵng",
+    "guide": {
+      "vi": "Rời phố Ông Ích Khiêm vào sân chùa để nhìn tượng Phật và mái chính điện. Đứng ở mép sân khi có người hành lễ.",
+      "en": "Step off Ông Ích Khiêm into the courtyard for the Buddha statue and the main hall roofline. Stay to the side during worship.",
+      "zh": "从翁益谦街拐进寺院，看佛像与正殿屋脊。遇到礼拜活动，在庭院侧边停留。",
+      "ko": "옹익키엠 거리에서 마당으로 들어가 불상과 법당 지붕을 보세요. 예불 중에는 마당 가장자리에 머무르세요."
+    }
+  },
+  {
+    "slug": "cao-dai-temple",
+    "group": "city",
+    "names": {
+      "vi": "Thánh thất Cao Đài Đà Nẵng",
+      "en": "Da Nang Cao Đài Temple",
+      "zh": "岘港高台教圣室",
+      "ko": "다낭 까오다이 사원"
+    },
+    "address": "63 Hải Phòng, Đà Nẵng",
+    "guide": {
+      "vi": "Quan sát biểu tượng Thiên Nhãn và màu sắc trên mặt tiền từ phía cổng. Hỏi người trực trước khi vào gian lễ.",
+      "en": "Look for the Divine Eye and the facade colours from the gate. Ask the attendant before entering the worship hall.",
+      "zh": "在门口观察天眼标志与立面的色彩。进入礼拜厅前先询问值守人员。",
+      "ko": "문 앞에서 천안 문양과 건물 정면의 색을 살펴보세요. 예배실에 들어가기 전에 관리인에게 물어보세요."
+    }
+  },
+  {
+    "slug": "ho-chi-minh-museum",
+    "group": "city",
+    "names": {
+      "vi": "Bảo tàng Hồ Chí Minh Chi nhánh Quân khu 5",
+      "en": "Ho Chi Minh Museum, Military Region 5 Branch",
+      "zh": "胡志明博物馆第五军区分馆",
+      "ko": "호찌민 박물관 제5군구 분관"
+    },
+    "address": "1 Duy Tân, Đà Nẵng",
+    "guide": {
+      "vi": "Đi theo biển tên phân khu Hồ Chí Minh ở cổng Duy Tân. Xem nhà sàn và khu trưng bày để hiểu cách công trình tái hiện nơi ở và làm việc.",
+      "en": "Follow the signs for the Ho Chi Minh branch at the Duy Tân entrance. See the stilt house and exhibition to understand how the site reconstructs his living and working quarters.",
+      "zh": "从维新街入口按胡志明博物馆分馆标识走，参观高脚屋与展厅，看馆方如何复原居住和办公空间。",
+      "ko": "주이떤 거리 입구에서 호찌민 분관 표지를 따라가세요. 고상가옥과 전시관에서 거주 및 집무 공간을 어떻게 재현했는지 살펴보세요."
+    }
+  },
+  {
+    "slug": "dragon-bridge",
+    "group": "river",
+    "names": {
+      "vi": "Cầu Rồng",
+      "en": "Dragon Bridge",
+      "zh": "龙桥",
+      "ko": "용다리"
+    },
+    "address": "Cầu Rồng, Đà Nẵng",
+    "guide": {
+      "vi": "Quan sát thân rồng từ bờ Bạch Đằng, rồi đổi sang bờ đông để thấy đầu rồng từ phía công viên. Xem lịch biểu diễn trong ngày trước khi chọn chỗ đứng.",
+      "en": "See the dragon’s body from the Bạch Đằng bank and its head from the park on the east side. Check the day’s show schedule before choosing a viewing spot.",
+      "zh": "先从白藤街江岸看龙身，再到东岸公园一侧看龙头。想等喷水喷火时，先查当天演出安排。",
+      "ko": "박당 강변에서 용의 몸체를 보고 동쪽 공원 쪽에서 머리를 보세요. 불과 물 공연을 보려면 당일 일정을 먼저 확인하세요."
+    }
+  },
+  {
+    "slug": "han-river-bridge",
+    "group": "river",
+    "names": {
+      "vi": "Cầu Sông Hàn",
+      "en": "Han River Bridge",
+      "zh": "韩江桥",
+      "ko": "한강 회전교"
+    },
+    "address": "Cầu Sông Hàn, Đà Nẵng",
+    "guide": {
+      "vi": "Ra đầu đường Lê Duẩn, nhìn trụ giữa cầu và đoạn nhịp xoay. Dọc Bạch Đằng có nhiều góc để chụp dây cầu phản chiếu trên mặt sông.",
+      "en": "At the end of Lê Duẩn, look for the central pier and the rotating span. Along Bạch Đằng you can frame the bridge cables with their reflection in the river.",
+      "zh": "到黎笋街尽头看中央桥墩和旋转桥跨。沿白藤街找角度，把桥索与江面倒影一同拍入。",
+      "ko": "레주언 거리 끝에서 중앙 교각과 회전 경간을 찾아보세요. 박당 강변에서는 케이블과 강물에 비친 모습을 함께 담을 수 있습니다."
+    }
+  },
+  {
+    "slug": "tran-thi-ly-bridge",
+    "group": "river",
+    "names": {
+      "vi": "Cầu Trần Thị Lý",
+      "en": "Trần Thị Lý Bridge",
+      "zh": "陈氏理桥",
+      "ko": "쩐티리 다리"
+    },
+    "address": "Cầu Trần Thị Lý, Đà Nẵng",
+    "guide": {
+      "vi": "Ngắm trụ nghiêng và dây văng xòe như cánh buồm từ lối đi ven sông. Để cả trụ và mặt nước trong khung hình lúc chạng vạng.",
+      "en": "From the riverside path, look for the slanted tower and the cables fanning out like a sail. At dusk frame the tower with the water below.",
+      "zh": "从江边步道看倾斜桥塔和像帆一样展开的拉索。暮色下来时，把桥塔和水面都收进画面。",
+      "ko": "강변 산책길에서 기울어진 주탑과 돛처럼 펼쳐진 케이블을 보세요. 해 질 무렵에는 주탑과 물을 한 프레임에 담아 보세요."
+    }
+  },
+  {
+    "slug": "thuan-phuoc-bridge",
+    "group": "river",
+    "names": {
+      "vi": "Cầu Thuận Phước",
+      "en": "Thuận Phước Bridge",
+      "zh": "顺福桥",
+      "ko": "투언프억 다리"
+    },
+    "address": "Cầu Thuận Phước, Đà Nẵng",
+    "guide": {
+      "vi": "Đến bờ sông phía bắc trung tâm để thấy hai tháp treo ở cửa sông. Chụp từ bờ để lấy được cả nhịp cầu và khoảng nước mở ra vịnh.",
+      "en": "Go north of downtown to see the suspension towers at the mouth of the river. Shoot from the bank to fit the span and the water opening toward the bay.",
+      "zh": "前往市中心北侧江岸看河口的两座悬索桥塔。从岸上拍摄，能一并收下桥跨和通向海湾的开阔水面。",
+      "ko": "도심 북쪽 강변에서 하구의 현수교 주탑 두 개를 보세요. 강둑에서 찍으면 다리 전체와 만으로 열린 수면을 함께 담을 수 있습니다."
+    }
+  },
+  {
+    "slug": "love-bridge",
+    "group": "river",
+    "names": {
+      "vi": "Cầu Tình Yêu Đà Nẵng",
+      "en": "Da Nang Love Bridge",
+      "zh": "岘港爱情桥",
+      "ko": "다낭 사랑의 다리"
+    },
+    "address": "Đường Trần Hưng Đạo, Đà Nẵng",
+    "guide": {
+      "vi": "Đi từ bờ Trần Hưng Đạo ra cầu đi bộ có đèn hình tim. Nhìn về phía tây để thấy đường chân trời thành phố qua khoảng trống giữa các cột đèn.",
+      "en": "From Trần Hưng Đạo, walk onto the riverside pier with heart-shaped lights. Between the lamps, look west for a clear view of the skyline.",
+      "zh": "从陈兴道街走上装有心形灯的亲水栈桥。透过灯柱之间的空隙向西看市区天际线。",
+      "ko": "쩐흥다오 거리에서 하트 조명이 달린 강변 보행 데크로 나가세요. 조명 기둥 사이로 서쪽 도심의 윤곽을 보세요."
+    }
+  },
+  {
+    "slug": "apec-park",
+    "group": "river",
+    "names": {
+      "vi": "Công viên APEC",
+      "en": "APEC Park",
+      "zh": "APEC 公园",
+      "ko": "아펙 공원"
+    },
+    "address": "Bình Hiên, Bạch Đằng, Đà Nẵng",
+    "guide": {
+      "vi": "Đi dọc chân mái vòm lưới thép để thấy các đường cong giao nhau. Đứng lùi về phía sông để chụp toàn mái và bậc thềm.",
+      "en": "Walk along the foot of the steel lattice canopy to see the curves intersect. Step back toward the river to frame the whole canopy and its steps.",
+      "zh": "沿钢网拱顶底部走，看交错的曲线。退向江岸一侧，可以把整个顶篷和台阶拍进去。",
+      "ko": "철제 격자 지붕 아래를 따라 걸으며 교차하는 곡선을 보세요. 강 쪽으로 물러나면 지붕과 계단을 한 번에 담을 수 있습니다."
+    }
+  },
+  {
+    "slug": "son-tra-night-market",
+    "group": "river",
+    "names": {
+      "vi": "Chợ đêm Sơn Trà",
+      "en": "Sơn Trà Night Market",
+      "zh": "山茶夜市",
+      "ko": "선짜 야시장"
+    },
+    "address": "Lý Nam Đế × Mai Hắc Đế, Đà Nẵng",
+    "guide": {
+      "vi": "Vào từ Mai Hắc Đế, chọn món ở khu hàng ăn rồi đi bộ ra bờ sông ngắm cầu Rồng. Hỏi tổng giá và cách tính phần trước khi gọi hải sản.",
+      "en": "Enter from Mai Hắc Đế, choose food from the stalls, then walk to the river for Dragon Bridge. Ask for the full price and portion size before ordering seafood.",
+      "zh": "从梅黑帝街进夜市，先逛餐饮摊，再走到江边看龙桥。点海鲜前问清分量与总价。",
+      "ko": "마이학데 거리로 들어가 먹거리 매대를 살핀 뒤 강변으로 걸어 용다리를 보세요. 해산물은 주문 전에 양과 총액을 확인하세요."
+    }
+  },
+  {
+    "slug": "east-sea-park",
+    "group": "river",
+    "names": {
+      "vi": "Công viên Biển Đông",
+      "en": "East Sea Park",
+      "zh": "东海公园",
+      "ko": "동해 공원"
+    },
+    "address": "Võ Nguyên Giáp, Đà Nẵng",
+    "guide": {
+      "vi": "Từ cuối đường Phạm Văn Đồng đi qua quảng trường để ra biển. Chụp khoảng sân mở với hàng dừa và giữ khoảng cách với đàn chim.",
+      "en": "Walk from the end of Phạm Văn Đồng through the plaza toward the sea. Frame the open square with its palms and give the birds room.",
+      "zh": "从范文同街尽头穿过广场走向海边。把开阔铺地和椰树放进画面，与鸟群保持距离。",
+      "ko": "팜반동 거리 끝에서 광장을 지나 바다 쪽으로 가세요. 넓은 광장과 야자수를 찍고 새 떼와 간격을 두세요."
+    }
+  },
+  {
+    "slug": "linh-ung-son-tra",
+    "group": "peninsula",
+    "names": {
+      "vi": "Chùa Linh Ứng Bãi Bụt",
+      "en": "Linh Ứng Pagoda, Sơn Trà",
+      "zh": "山茶半岛灵应寺",
+      "ko": "선짜 영응사"
+    },
+    "address": "Bãi Bụt, Hoàng Sa, Đà Nẵng",
+    "guide": {
+      "vi": "Từ cổng Bãi Bụt đi qua sân chùa đến tượng Quan Âm hướng ra biển. Dành thêm thời gian nhìn bờ biển thành phố từ sân ngoài.",
+      "en": "From the Bãi Bụt gate, cross the temple courtyard to the seaward-facing Guanyin statue. Allow time to view the city’s coastline from the outer court.",
+      "zh": "从拜佛滩入口穿过寺院广场，走到朝海的观音像前，再从外围庭院看岘港海岸线。",
+      "ko": "바이붓 입구에서 사찰 마당을 지나 바다를 향한 관음상으로 가세요. 바깥 마당에서 다낭 해안선도 내려다보세요."
+    }
+  },
+  {
+    "slug": "dong-dinh-museum",
+    "group": "peninsula",
+    "names": {
+      "vi": "Bảo tàng Đồng Đình",
+      "en": "Đồng Đình Museum",
+      "zh": "同亭博物馆",
+      "ko": "동딘 박물관"
+    },
+    "address": "Hoàng Sa, Sơn Trà, Đà Nẵng",
+    "guide": {
+      "vi": "Theo lối vườn dốc đến các nhà trưng bày nhỏ. Dành một lượt cho gốm và một lượt cho cách các ngôi nhà nằm giữa tán cây.",
+      "en": "Follow the sloping garden path to the small exhibition houses. Give time to both the pottery and the way the houses sit under the trees.",
+      "zh": "沿坡地园径走到各座小展馆。看完陶器后，再观察展馆怎样利用树冠遮荫、顺坡布置。",
+      "ko": "경사진 정원길을 따라 작은 전시관을 둘러보세요. 도자기를 본 뒤 나무 그늘에 들어선 건물 배치도 살펴보세요."
+    }
+  },
+  {
+    "slug": "ban-co-peak",
+    "group": "peninsula",
+    "names": {
+      "vi": "Đỉnh Bàn Cờ",
+      "en": "Bàn Cờ Peak",
+      "zh": "棋盘峰",
+      "ko": "반꺼 정상"
+    },
+    "address": "Đỉnh Bàn Cờ, Sơn Trà, Đà Nẵng",
+    "guide": {
+      "vi": "Từ điểm dừng xe được phép, theo bậc lên khu tượng đánh cờ. Khi nhìn rõ, quan sát cửa sông và các dải bờ biển từ cùng một điểm.",
+      "en": "From the permitted drop-off, take the steps to the chess statue. In clear weather look for both the river mouth and the curve of the coastline.",
+      "zh": "从允许停车的落客点沿阶梯到下棋塑像。能见度好时，在同一个位置辨认韩江河口和海岸弧线。",
+      "ko": "허용된 하차 지점에서 계단을 올라 장기 두는 동상으로 가세요. 날이 맑으면 한 자리에서 하구와 굽은 해안을 내려다보세요."
+    }
+  },
+  {
+    "slug": "son-tra-banyan",
+    "group": "peninsula",
+    "names": {
+      "vi": "Cây đa di sản Sơn Trà",
+      "en": "Sơn Trà Heritage Banyan",
+      "zh": "山茶半岛遗产榕树",
+      "ko": "선짜 유산 반얀나무"
+    },
+    "address": "Cây đa di sản Sơn Trà, Đà Nẵng",
+    "guide": {
+      "vi": "Nhìn dọc thân cây để phân biệt rễ buông với các rễ chống đã chạm đất. Đi cùng hướng dẫn tại chốt và đứng trên phần đường cho khách.",
+      "en": "Look along the trunk to distinguish hanging roots from the prop roots that have reached the ground. Follow checkpoint directions and stay on the visitor path.",
+      "zh": "沿树干看悬在空中的气根与落地形成的支柱根。遵循检查站指引，沿游客通道观察。",
+      "ko": "줄기를 따라 공중에 늘어진 뿌리와 땅에 닿은 지지 뿌리를 구분해 보세요. 통제소 안내를 따르고 방문객 통로에 머무르세요."
+    }
+  },
+  {
+    "slug": "nam-o-reef",
+    "group": "bay",
+    "names": {
+      "vi": "Rạn Nam Ô",
+      "en": "Nam Ô Reef",
+      "zh": "南乌礁滩",
+      "ko": "남오 암초 해안"
+    },
+    "address": "Nam Ô, Đà Nẵng",
+    "guide": {
+      "vi": "Chọn lối ra biển gần làng Nam Ô và đứng trên bờ để nhìn dải đá lộ ra khi triều xuống. So sánh màu rêu với cát và nước mà không bước lên đá trơn.",
+      "en": "Use the shore access near Nam Ô village and watch the reef emerge at low tide. Frame the moss, sand and water from stable ground.",
+      "zh": "从南乌村附近的入口抵达海边，在岸上观察退潮时露出的礁石。找稳固位置拍苔藓、沙滩和海水。",
+      "ko": "남오 마을 인근 해안 입구에서 썰물 때 드러나는 바위를 보세요. 미끄러운 돌을 밟지 않고 안정된 곳에서 이끼와 모래, 바다를 함께 담으세요."
+    }
+  },
+  {
+    "slug": "hai-van-gate",
+    "group": "bay",
+    "names": {
+      "vi": "Hải Vân Quan",
+      "en": "Hải Vân Gate",
+      "zh": "海云关",
+      "ko": "하이반 관문"
+    },
+    "address": "Đèo Hải Vân, Đà Nẵng–Huế",
+    "guide": {
+      "vi": "Dừng tại khu đỗ xe ở đỉnh đèo để xem cổng đá và đường qua yên núi. Khi trời quang, nhìn về hai phía để thấy sự thay đổi từ vịnh sang núi.",
+      "en": "Use the summit parking area and walk to the stone gate at the saddle. In clear weather look both ways to see the shift between bay and mountain slopes.",
+      "zh": "在垭口停车区下车，步行看石砌关门与翻越山脊的道路。天气晴朗时向两侧看海湾和山坡。",
+      "ko": "고갯마루 주차장에 내려 석문과 산등성이를 넘는 도로를 보세요. 날이 맑으면 양쪽의 만과 산비탈을 살펴보세요."
+    }
+  },
+  {
+    "slug": "ba-na-hills",
+    "group": "bay",
+    "names": {
+      "vi": "Bà Nà Hills",
+      "en": "Bà Nà Hills",
+      "zh": "巴拿山",
+      "ko": "바나힐"
+    },
+    "address": "Hòa Ninh, Đà Nẵng",
+    "guide": {
+      "vi": "Bắt đầu ở ga cáp treo dưới núi. Sau khi lên, chọn lịch giữa các khu ngoài trời và trong nhà theo mây, rồi dành đủ thời gian quay về đúng ga.",
+      "en": "Start at the lower cable-car station. At the top choose outdoor and indoor stops around the cloud cover and leave time to return to the correct station.",
+      "zh": "从山下索道站出发。上山后按云雾情况安排室内外项目，留出时间回到正确的返程站。",
+      "ko": "아래쪽 케이블카 역에서 출발하세요. 산 위에서는 구름 상태에 따라 실내외 일정을 정하고 돌아오는 역까지 갈 시간을 남겨 두세요."
+    }
+  },
+  {
+    "slug": "than-tai-hot-springs",
+    "group": "bay",
+    "names": {
+      "vi": "Công viên Suối khoáng nóng Núi Thần Tài",
+      "en": "Núi Thần Tài Hot Springs Park",
+      "zh": "神财山温泉公园",
+      "ko": "누이떤따이 온천 공원"
+    },
+    "address": "Hòa Phú, Đà Nẵng",
+    "guide": {
+      "vi": "Từ cổng xem sơ đồ để chọn khu ngâm khoáng và khu nước vui chơi. Chừa thời gian thay đồ giữa các khu và đọc bảng nhiệt độ trước khi vào bể.",
+      "en": "At the entrance, use the plan to locate the mineral baths and water play areas. Allow time to change and read each pool’s temperature sign before entering.",
+      "zh": "从入口看图，先选泡温泉还是玩水。预留换衣时间，下池前看水温标牌。",
+      "ko": "입구 안내도에서 온천탕과 물놀이 구역을 찾아보세요. 옷 갈아입을 시간을 잡고 탕에 들어가기 전에 수온 표지를 읽으세요."
+    }
+  },
+  {
+    "slug": "an-bang-beach",
+    "group": "satellite",
+    "names": {
+      "vi": "Bãi biển An Bàng",
+      "en": "An Bàng Beach",
+      "zh": "安邦海滩",
+      "ko": "안방 해변"
+    },
+    "address": "Hai Bà Trưng, Hội An",
+    "guide": {
+      "vi": "Đi hết Hai Bà Trưng đến lối xuống biển rồi quay nhìn dải cát theo hai hướng. Chọn điểm nghỉ ngay gần lối lên nếu muốn về phố cổ trong ngày.",
+      "en": "Follow Hai Bà Trưng to the beach access and look along the sand in both directions. Stay close to the access if you plan to return to the old town the same day.",
+      "zh": "沿二征夫人街到海滩通道，向两边看沙岸。当日还要回古城时，选靠近通道的位置休息。",
+      "ko": "하이바쯩 거리 끝 해변 통로에서 양쪽 모래사장을 살펴보세요. 당일 구시가지로 돌아갈 계획이면 통로 가까이에 자리를 잡으세요."
+    }
+  },
+  {
+    "slug": "tra-que-village",
+    "group": "satellite",
+    "names": {
+      "vi": "Làng rau Trà Quế",
+      "en": "Trà Quế Vegetable Village",
+      "zh": "茶桂蔬菜村",
+      "ko": "짜께 채소 마을"
+    },
+    "address": "Cẩm Hà, Hội An",
+    "guide": {
+      "vi": "Theo đường giữa các luống để nhìn cách nông dân chia ô và tưới rau. Hỏi trước khi bước vào luống hoặc tham gia hoạt động làm vườn.",
+      "en": "Follow the path between the plots to see how growers divide and water their beds. Ask before stepping into a plot or joining a gardening activity.",
+      "zh": "沿菜畦之间的小路看农户如何分田和浇水。下田或参加农事体验前先征得同意。",
+      "ko": "밭 사이 길에서 농부들이 이랑을 나누고 물을 주는 모습을 보세요. 밭에 들어가거나 농사 체험을 하려면 먼저 물어보세요."
+    }
+  },
+  {
+    "slug": "thanh-ha-pottery-village",
+    "group": "satellite",
+    "names": {
+      "vi": "Làng gốm Thanh Hà",
+      "en": "Thanh Hà Pottery Village",
+      "zh": "清河陶艺村",
+      "ko": "탄하 도자기 마을"
+    },
+    "address": "Thanh Hà, Hội An",
+    "guide": {
+      "vi": "Đi theo đường làng đến một xưởng đang mở, xem công đoạn tạo hình trên bàn xoay rồi tìm màu đất nung trên các sản phẩm đã hoàn thiện.",
+      "en": "Follow the village lane to an open workshop, watch shaping on the wheel, then compare the fired clay colours of the finished pieces.",
+      "zh": "沿村巷找一间开放的工坊，先看转盘拉坯，再比较成品烧成后的陶土颜色。",
+      "ko": "마을 골목에서 문을 연 공방을 찾아 물레 성형을 보고, 완성품에서 구운 흙의 색을 비교해 보세요."
+    }
+  },
+  {
+    "slug": "bay-mau-coconut-forest",
+    "group": "satellite",
+    "names": {
+      "vi": "Rừng dừa Bảy Mẫu",
+      "en": "Bảy Mẫu Coconut Forest",
+      "zh": "七亩水椰林",
+      "ko": "바이마우 코코넛 숲"
+    },
+    "address": "Cẩm Thanh, Hội An",
+    "guide": {
+      "vi": "Đến bến trong làng Cẩm Thanh và hỏi rõ lộ trình thuyền thúng. Chọn chuyến đi chậm nếu muốn quan sát rặng dừa nước hai bên lạch.",
+      "en": "At a Cẩm Thanh village landing, ask where the basket boat goes. Choose a slow ride for a closer look at the nipa palms along the channels.",
+      "zh": "到锦清村的码头后先问清簸箕船路线。想仔细看水道两旁的水椰，可选慢行船程。",
+      "ko": "깜탄 마을 선착장에서 바구니배가 어디까지 가는지 물어보세요. 수로 양쪽의 니파야자를 보려면 느린 코스를 고르세요."
+    }
+  },
+  {
+    "slug": "my-son-sanctuary",
+    "group": "satellite",
+    "names": {
+      "vi": "Thánh địa Mỹ Sơn",
+      "en": "Mỹ Sơn Sanctuary",
+      "zh": "美山圣地",
+      "ko": "미선 유적지"
+    },
+    "address": "Duy Phú, Thu Bồn, Đà Nẵng",
+    "guide": {
+      "vi": "Từ cổng đi theo biển đến cụm tháp B, C và D. Quan sát mạch gạch và khung cửa đá từ lối dành cho khách.",
+      "en": "From the entrance follow signs to groups B, C and D. Look for the brick joints and stone doorframes from the visitor paths.",
+      "zh": "从入口按指示去 B、C、D 三组塔群，在游客通道上观察砖缝和石门框。",
+      "ko": "입구에서 표지를 따라 B·C·D 탑군으로 가세요. 방문객 통로에서 벽돌 이음과 석재 문틀을 살펴보세요."
+    }
+  },
+  {
+    "slug": "buddhist-culture-museum",
+    "group": "marble",
+    "names": {
+      "vi": "Bảo tàng Văn hóa Phật giáo",
+      "en": "Museum of Buddhist Culture",
+      "zh": "佛教文化博物馆",
+      "ko": "불교문화 박물관"
+    },
+    "address": "Chùa Quán Thế Âm, 48 Sư Vạn Hạnh, Đà Nẵng",
+    "guide": {
+      "vi": "Vào chùa Quán Thế Âm từ đường Sư Vạn Hạnh. Lên tầng hai của chính điện để xem tượng và pháp khí.",
+      "en": "Enter Quán Thế Âm Pagoda from Sư Vạn Hạnh. Head upstairs in the main hall for Buddhist sculpture and ritual objects.",
+      "zh": "从师万行街进观世音寺，到正殿二楼看佛教塑像和法器。",
+      "ko": "스반한 거리에서 꽌테엄 사원으로 들어가 본당 2층의 불상과 의식 도구를 보세요."
+    }
+  },
+  {
+    "slug": "kim-bong-carpentry-village",
+    "group": "satellite",
+    "names": {
+      "vi": "Làng mộc Kim Bồng",
+      "en": "Kim Bồng Carpentry Village",
+      "zh": "金蓬木工村",
+      "ko": "낌봉 목공 마을"
+    },
+    "address": "Cẩm Kim, Hội An",
+    "guide": {
+      "vi": "Theo đường làng đến xưởng mộc. Quan sát cách thợ chọn thớ gỗ trước khi chạm hoặc ghép.",
+      "en": "Follow the village lane to a workshop. Watch how artisans choose the grain before carving or joining.",
+      "zh": "沿村巷找一间木工坊，看工匠怎样选木纹、雕刻和拼接。",
+      "ko": "마을 골목에서 목공방을 찾아 나뭇결을 고르고 조각하거나 짜 맞추는 과정을 보세요."
+    }
   }
 ]

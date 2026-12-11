@@ -23,12 +23,16 @@ for(const route of routes){
   walk(document,n=>{const cls=(get(n,'class')||'').split(/\s+/);const marker=cls.find(c=>/^lang-(vi|en|zh|ko)$/.test(c));if(marker&&marker!=='lang-'+lang&&n.parentNode)n.parentNode.childNodes=n.parentNode.childNodes.filter(c=>c!==n);});
   let head,body,html,title;const nodes=[];walk(document,n=>{nodes.push(n);if(n.tagName==='head')head=n;if(n.tagName==='body')body=n;if(n.tagName==='html')html=n;if(n.tagName==='title')title=n;});
   const titles=JSON.parse(get(html,'data-titles')||'{}'),descs=JSON.parse(get(html,'data-descs')||'{}');set(html,'lang',lang);set(html,'data-lang',lang);replaceText(title,titles[lang]||text(title));html.attrs=html.attrs.filter(a=>!['data-titles','data-descs'].includes(a.name));
+  const placePhoto=nodes.find(n=>get(n,'data-place-photo')!==undefined);
+  const placeMap=nodes.find(n=>get(n,'data-place-map')!==undefined);
+  const placeAddress=nodes.find(n=>get(n,'data-place-address')!==undefined);
   head.childNodes=head.childNodes.filter(n=>!(n.tagName==='link'&&['canonical','alternate'].includes(get(n,'rel'))));
   for(const n of nodes){
    if(n.tagName==='meta'&&['description','og:description'].includes(get(n,'name')||get(n,'property')))set(n,'content',descs[lang]||'');
    if(n.tagName==='meta'&&get(n,'property')==='og:title')set(n,'content',text(title));
    if(n.tagName==='meta'&&get(n,'property')==='og:url')set(n,'content',site+local);
-   if(n.tagName==='meta'&&get(n,'property')==='og:image:alt')set(n,'content',alt.hero[lang]);
+   if(n.tagName==='meta'&&get(n,'property')==='og:image'&&placePhoto)set(n,'content',site+get(placePhoto,'src'));
+   if(n.tagName==='meta'&&get(n,'property')==='og:image:alt')set(n,'content',get(placePhoto??{},'data-alt-'+lang)||alt.hero[lang]);
    if(n.tagName==='img'&&get(n,'data-alt-'+lang)){set(n,'alt',get(n,'data-alt-'+lang));n.attrs=n.attrs.filter(a=>!a.name.startsWith('data-alt-'));}
    if(n.tagName==='a'){
     const href=get(n,'href');if(href?.startsWith('/')&&!href.startsWith('//')&&!/\.(svg|js|css|webp|png|jpg)/.test(href)&&!href.startsWith('/api/'))set(n,'href','/'+prefix+href.slice(1));
@@ -45,6 +49,11 @@ for(const route of routes){
   const faq=[];walk(document,n=>{if(n.tagName==='details'){const q=n.childNodes.find(c=>c.tagName==='summary');const a=n.childNodes.find(c=>c.tagName==='div');if(q&&a)faq.push({'@type':'Question',name:text(q).trim(),acceptedAnswer:{'@type':'Answer',text:text(a).trim()}});}});
   const h1=nodes.find(n=>n.tagName==='h1');const schemas=[{'@context':'https://schema.org','@type':'WebPage',url:site+local,name:text(title),inLanguage:lang,isPartOf:{'@type':'WebSite',name:'Independent Con Market guide',url:site+'/'} }];
   if(!topic)schemas.push({'@context':'https://schema.org','@type':'TouristAttraction',name:'Chợ Cồn · Con Market',url:site+local,hasMap:'https://maps.app.goo.gl/MS8rWseJ7bPBQRrt8',geo:{'@type':'GeoCoordinates',latitude:16.0677927,longitude:108.2144834}});
+  if(placeMap&&placeAddress)schemas.push({
+   '@context':'https://schema.org','@type':'TouristAttraction',name:text(h1).trim(),url:site+local,
+   address:get(placeAddress,'data-place-address'),hasMap:get(placeMap,'href'),
+   ...(placePhoto ? {image:site+get(placePhoto,'src')} : {}),
+  });
   if(topic&&topic!=='404/')schemas.push({'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'Chợ Cồn',item:site+'/'+prefix},{'@type':'ListItem',position:2,name:text(h1||title).trim(),item:site+local}]});
   if(faq.length)schemas.push({'@context':'https://schema.org','@type':'FAQPage',mainEntity:faq});
   for(const schema of schemas)head.childNodes.push(...parseFragment('<script type="application/ld+json">'+JSON.stringify(schema).replace(/</g,'\\u003c')+'</script>').childNodes);

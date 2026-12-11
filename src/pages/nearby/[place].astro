@@ -4,17 +4,25 @@ import LanguageSwitch from '../../components/LanguageSwitch.astro';
 import SiteFooter from '../../components/SiteFooter.astro';
 import places from '../../data/nearby.json';
 import photos from '../../data/nearby-photos.json';
-import {groups, labels, languages} from '../../data/nearby-copy';
+import {nearbyGroups as groups, labels, languages, visitLabels} from '../../data/nearby-copy';
+import {visitFacts, ratingSnapshots} from '../../data/nearby-facts';
 
 export function getStaticPaths() {
   return places.map(place => ({params:{place:place.slug}, props:{place}}));
 }
-const {place} = Astro.props;
+const {place} = Astro.props as {place: typeof places[number]};
 const group = groups[place.group as keyof typeof groups];
-const map = 'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent([place.names.vi,place.address,'Đà Nẵng','Việt Nam'].join(', '));
+const area = /Đà Nẵng|Hội An/.test(place.address) ? '' : place.group === 'hoian' ? ', Hội An' : ', Đà Nẵng';
+const destination = encodeURIComponent(place.names.vi + ', ' + place.address + area + ', Việt Nam');
+const map = 'https://www.google.com/maps/search/?api=1&query=' + destination;
+const directions = 'https://www.google.com/maps/dir/?api=1&origin=Ch%E1%BB%A3%20C%E1%BB%93n%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng&destination=' + destination;
+const facts = visitFacts[place.slug];
+const rating = ratingSnapshots[place.slug];
+const source = facts?.source ?? group.url;
+const ratingText = rating && rating.score.toFixed(1) + ' (' + rating.count.toLocaleString('en-US') + ')';
 const makeTitle = (l: typeof languages[number]) => place.names[l] + ' · ' + group.title[l];
 const related = places.filter(p => p.group===place.group && p.slug!==place.slug);
-const photo = (photos as Record<string,{src:string,artist:string,license:string,licenseUrl:string,source:string}>)[place.slug];
+const photo = (photos as Record<string,{src:string,artist:string,license?:string,licenseUrl?:string,source:string,width?:number,height?:number}>)[place.slug];
 ---
 <BaseLayout title={makeTitle('vi')} titleEn={makeTitle('en')} titleZh={makeTitle('zh')} titleKo={makeTitle('ko')}
  description={place.guide.vi} descriptionEn={place.guide.en} descriptionZh={place.guide.zh} descriptionKo={place.guide.ko}
@@ -25,29 +33,64 @@ const photo = (photos as Record<string,{src:string,artist:string,license:string,
       <a href="/#nearby">{languages.map(l => <span class={'lang-'+l}>{labels.nearby[l]}</span>)}</a>
       <h1 class="display">{languages.map(l => <span class={'lang-'+l}>{place.names[l]}</span>)}</h1>
       <p>{languages.map(l => <span class={'lang-'+l}>{group.title[l]}</span>)}</p>
-      <a href={map}>{languages.map(l => <span class={'lang-'+l}>{labels.map[l]} · {place.names[l]}</span>)}</a>
+      {rating && <p><a href="#reviews">{ratingText} · Google</a></p>}
+      <a data-place-map href={map}>{languages.map(l => <span class={'lang-'+l}>{labels.map[l]} · {place.names[l]}</span>)}</a>
     </div>
   </header>
-  <main class="place-body">
+  <main class="place-body" data-place-address={place.address}>
     <section><h2>{languages.map(l => <span class={'lang-'+l}>{labels.about[l]}</span>)}</h2>
       {languages.map(l => <p class={'lang-'+l}>{group.about[l]}</p>)}
-      <a href={group.authority}>{languages.map(l => <span class={'lang-'+l}>{labels.source[l]}</span>)}</a>
+      {facts?.manager && <p><strong>{languages.map(l => <span class={'lang-'+l}>{visitLabels.management[l]} · {typeof facts.manager === 'string' ? facts.manager : facts.manager?.[l]}</span>)}</strong></p>}
+      <a href={facts?.manager ? source : group.authority}>{languages.map(l => <span class={'lang-'+l}>{labels.source[l]}</span>)}</a>
     </section>
-    <section><h2>{languages.map(l => <span class={'lang-'+l}>{labels.look[l]}</span>)}</h2>
+    <section id="visit"><h2>{languages.map(l => <span class={'lang-'+l}>{visitLabels.basics[l]}</span>)}</h2>
+      <dl class="place-facts">
+        <dt>{languages.map(l => <span class={'lang-'+l}>{visitLabels.address[l]}</span>)}</dt>
+        <dd><a href={map}>{place.address}</a></dd>
+        <dt>{languages.map(l => <span class={'lang-'+l}>{visitLabels.hours[l]}</span>)}</dt>
+        <dd>{facts?.hours ?? <a href={source}>{languages.map(l => <span class={'lang-'+l}>{visitLabels.check[l]}</span>)}</a>}</dd>
+        <dt>{languages.map(l => <span class={'lang-'+l}>{visitLabels.admission[l]}</span>)}</dt>
+        <dd><a href={source}>{facts?.fee ?? languages.map(l => <span class={'lang-'+l}>{visitLabels.check[l]}</span>)}</a></dd>
+      </dl>
+      <a href={source}>{languages.map(l => <span class={'lang-'+l}>{labels.link[l]}</span>)}</a>
+    </section>
+    <section id="look"><h2>{languages.map(l => <span class={'lang-'+l}>{labels.look[l]}</span>)}</h2>
       {languages.map(l => <p class={'lang-'+l}>{place.guide[l]}</p>)}
-      {photo ? <figure><img src={photo.src} alt={place.names.vi} loading="lazy" /><figcaption><a href={photo.source}>{photo.artist}</a> · {photo.licenseUrl ? <a href={photo.licenseUrl}>{photo.license}</a> : photo.license}</figcaption></figure> :
+      {photo ? <figure><img data-place-photo src={photo.src} alt={place.names.vi} data-alt-vi={place.names.vi} data-alt-en={place.names.en} data-alt-zh={place.names.zh} data-alt-ko={place.names.ko} width={photo.width} height={photo.height} loading="lazy" /><figcaption><a href={photo.source}>{photo.artist}</a>{photo.license && <> · {photo.licenseUrl ? <a href={photo.licenseUrl}>{photo.license}</a> : photo.license}</>}</figcaption></figure> :
         <aside class="map-card"><span>{place.names.vi}</span><a href={map}>{languages.map(l => <span class={'lang-'+l}>{labels.image[l]}</span>)}</a></aside>}
     </section>
     <section><h2>{languages.map(l => <span class={'lang-'+l}>{labels.walk[l]}</span>)}</h2>
       {languages.map(l => <p class={'lang-'+l}>{group.route[l]}</p>)}
       <a href={map}>{place.address} · {place.names.vi}</a>
+      <h3>{languages.map(l => <span class={'lang-'+l}>{visitLabels.route[l]}</span>)}</h3>
+      <ol>
+        <li><a href={directions}>{languages.map(l => <span class={'lang-'+l}>{visitLabels.travel[l]}</span>)}</a></li>
+        <li><a href="#look">{languages.map(l => <span class={'lang-'+l}>{labels.look[l]}</span>)}</a></li>
+        <li><a href="#related">{languages.map(l => <span class={'lang-'+l}>{labels.more[l]}</span>)}</a></li>
+      </ol>
+    </section>
+    <section id="reviews"><h2>{languages.map(l => <span class={'lang-'+l}>{visitLabels.reviews[l]}</span>)}</h2>
+      {rating && <p>{languages.map(l => <span class={'lang-'+l}><strong>{ratingText}</strong> · <a href={rating.source}>Google Travel</a> · {visitLabels.checked[l]} <time datetime={rating.checked}>{rating.checked}</time></span>)}</p>}
+      <p><a href={map}>{languages.map(l => <span class={'lang-'+l}>{visitLabels.reviewLink[l]}</span>)}</a></p>
     </section>
     <section><h2>{languages.map(l => <span class={'lang-'+l}>{labels.faq[l]}</span>)}</h2>
       <details open><summary>{languages.map(l => <span class={'lang-'+l}>{labels.q[l]}</span>)}</summary>
       <div>{languages.map(l => <p class={'lang-'+l}>{group.advice[l]}</p>)}</div></details>
+      <details><summary>{languages.map(l => <span class={'lang-'+l}>{visitLabels.where[l]}</span>)}</summary>
+        <div><p><a href={map}>{place.address} · {place.names.vi}</a></p></div>
+      </details>
+      <details><summary>{languages.map(l => <span class={'lang-'+l}>{visitLabels.price[l]}</span>)}</summary>
+        <div><p><a href="#visit">{languages.map(l => <span class={'lang-'+l}>{visitLabels.basics[l]}</span>)}</a></p></div>
+      </details>
+      <details><summary>{languages.map(l => <span class={'lang-'+l}>{visitLabels.travelQ[l]}</span>)}</summary>
+        <div>{languages.map(l => <p class={'lang-'+l}>{group.route[l]}</p>)}</div>
+      </details>
+      <details><summary>{languages.map(l => <span class={'lang-'+l}>{visitLabels.onward[l]}</span>)}</summary>
+        <div><p><a href="#related">{languages.map(l => <span class={'lang-'+l}>{labels.more[l]}</span>)}</a></p></div>
+      </details>
       <a href={group.url}>{languages.map(l => <span class={'lang-'+l}>{labels.link[l]}</span>)}</a>
     </section>
-    <section><h2>{languages.map(l => <span class={'lang-'+l}>{labels.more[l]}</span>)}</h2>
+    <section id="related"><h2>{languages.map(l => <span class={'lang-'+l}>{labels.more[l]}</span>)}</h2>
       <ul>{related.map(p => <li><a href={'/nearby/'+p.slug+'/'}>{languages.map(l => <span class={'lang-'+l}>{p.names[l]}</span>)}</a></li>)}</ul>
     </section>
   </main><SiteFooter />
@@ -60,6 +103,9 @@ const photo = (photos as Record<string,{src:string,artist:string,license:string,
  .place-body h2{font:600 clamp(1.5rem,3vw,2.3rem) Fraunces,serif;margin:0}
  .place-body p{font-size:1.08rem;line-height:1.75;max-width:75ch;margin:1rem 0}.place-body ul{columns:2;padding-left:1.2rem}
  .place-body li{break-inside:avoid;margin-bottom:.5rem}.place-body img{max-width:100%;max-height:32rem;object-fit:contain}
+ .place-body img{height:auto}.place-body figure{margin:1rem 0}
+ .place-facts{display:grid;grid-template-columns:minmax(7rem,auto) 1fr;gap:.65rem 1rem}.place-facts dd{margin:0}.place-facts dt{font-weight:700}
+ .place-body details{margin:.75rem 0}.place-body summary{cursor:pointer}
  .map-card{margin-top:1.2rem;display:flex;flex-wrap:wrap;gap:.6rem 2rem;align-items:center;padding:1.2rem;border-left:4px solid #b94634;background:#eee5d5}
  @media(max-width:600px){.place-body ul{columns:1}}
 </style>
