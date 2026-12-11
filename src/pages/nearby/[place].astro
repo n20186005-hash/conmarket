@@ -4,7 +4,8 @@ import LanguageSwitch from '../../components/LanguageSwitch.astro';
 import SiteFooter from '../../components/SiteFooter.astro';
 import places from '../../data/nearby.json';
 import photos from '../../data/nearby-photos.json';
-import {nearbyGroups as groups, labels, languages, visitLabels} from '../../data/nearby-copy';
+import detailCopy from '../../data/nearby-detail.json';
+import {nearbyGroups as groups, labels, languages, visitLabels, type Language} from '../../data/nearby-copy';
 import {visitFacts, ratingSnapshots} from '../../data/nearby-facts';
 
 export function getStaticPaths() {
@@ -12,8 +13,21 @@ export function getStaticPaths() {
 }
 const {place} = Astro.props as {place: typeof places[number]};
 const group = groups[place.group as keyof typeof groups];
+interface PlaceDetail {
+  background: Record<Language, string>;
+  route: Record<Language, string>;
+  stewardship?: Record<Language, string>;
+  stewardshipSource?: string;
+  questions: {q: Record<Language, string>; a: Record<Language, string>};
+}
+const detail = (detailCopy as Partial<Record<string, PlaceDetail>>)[place.slug];
+const aboutTitle = {
+  vi: 'Về ' + place.names.vi, en: 'About ' + place.names.en,
+  zh: '关于' + place.names.zh, ko: place.names.ko + ' 소개',
+};
 const area = /Đà Nẵng|Hội An/.test(place.address) ? '' : place.group === 'hoian' ? ', Hội An' : ', Đà Nẵng';
-const destination = encodeURIComponent(place.names.vi + ', ' + place.address + area + ', Việt Nam');
+const addressHasName = place.address.toLocaleLowerCase('vi').startsWith(place.names.vi.toLocaleLowerCase('vi') + ',');
+const destination = encodeURIComponent((addressHasName ? place.address : place.names.vi + ', ' + place.address) + area + ', Việt Nam');
 const map = 'https://www.google.com/maps/search/?api=1&query=' + destination;
 const directions = 'https://www.google.com/maps/dir/?api=1&origin=Ch%E1%BB%A3%20C%E1%BB%93n%2C%20%C4%90%C3%A0%20N%E1%BA%B5ng&destination=' + destination;
 const facts = visitFacts[place.slug];
@@ -38,10 +52,11 @@ const photo = (photos as Record<string,{src:string,artist:string,license?:string
     </div>
   </header>
   <main class="place-body" data-place-address={place.address}>
-    <section><h2>{languages.map(l => <span class={'lang-'+l}>{labels.about[l]}</span>)}</h2>
-      {languages.map(l => <p class={'lang-'+l}>{group.about[l]}</p>)}
+    <section id="about"><h2>{languages.map(l => <span class={'lang-'+l}>{detail ? aboutTitle[l] : labels.about[l]}</span>)}</h2>
       {facts?.manager && <p><strong>{languages.map(l => <span class={'lang-'+l}>{visitLabels.management[l]} · {typeof facts.manager === 'string' ? facts.manager : facts.manager?.[l]}</span>)}</strong></p>}
-      <a href={facts?.manager ? source : group.authority}>{languages.map(l => <span class={'lang-'+l}>{labels.source[l]}</span>)}</a>
+      {detail?.stewardship && languages.map(l => <p class={'lang-'+l}>{detail.stewardship?.[l]}</p>)}
+      {languages.map(l => <p class={'lang-'+l}>{detail?.background[l] ?? group.about[l]}</p>)}
+      <a href={detail?.stewardshipSource ?? facts?.managerSource ?? (detail || facts?.manager ? source : group.authority)}>{languages.map(l => <span class={'lang-'+l}>{labels.source[l]}</span>)}</a>
     </section>
     <section id="visit"><h2>{languages.map(l => <span class={'lang-'+l}>{visitLabels.basics[l]}</span>)}</h2>
       <dl class="place-facts">
@@ -55,38 +70,46 @@ const photo = (photos as Record<string,{src:string,artist:string,license?:string
       <a href={source}>{languages.map(l => <span class={'lang-'+l}>{labels.link[l]}</span>)}</a>
     </section>
     <section id="look"><h2>{languages.map(l => <span class={'lang-'+l}>{labels.look[l]}</span>)}</h2>
-      {languages.map(l => <p class={'lang-'+l}>{place.guide[l]}</p>)}
+      {!detail && languages.map(l => <p class={'lang-'+l}>{place.guide[l]}</p>)}
       {photo ? <figure><img data-place-photo src={photo.src} alt={place.names.vi} data-alt-vi={place.names.vi} data-alt-en={place.names.en} data-alt-zh={place.names.zh} data-alt-ko={place.names.ko} width={photo.width} height={photo.height} loading="lazy" /><figcaption><a href={photo.source}>{photo.artist}</a>{photo.license && <> · {photo.licenseUrl ? <a href={photo.licenseUrl}>{photo.license}</a> : photo.license}</>}</figcaption></figure> :
         <aside class="map-card"><span>{place.names.vi}</span><a href={map}>{languages.map(l => <span class={'lang-'+l}>{labels.image[l]}</span>)}</a></aside>}
     </section>
     <section><h2>{languages.map(l => <span class={'lang-'+l}>{labels.walk[l]}</span>)}</h2>
-      {languages.map(l => <p class={'lang-'+l}>{group.route[l]}</p>)}
+      {!detail && languages.map(l => <p class={'lang-'+l}>{group.route[l]}</p>)}
       <a href={map}>{place.address} · {place.names.vi}</a>
       <h3>{languages.map(l => <span class={'lang-'+l}>{visitLabels.route[l]}</span>)}</h3>
       <ol>
         <li><a href={directions}>{languages.map(l => <span class={'lang-'+l}>{visitLabels.travel[l]}</span>)}</a></li>
-        <li><a href="#look">{languages.map(l => <span class={'lang-'+l}>{labels.look[l]}</span>)}</a></li>
+        <li>{detail ? languages.map(l => <span class={'lang-'+l}>{place.guide[l]}</span>) :
+          <a href="#look">{languages.map(l => <span class={'lang-'+l}>{labels.look[l]}</span>)}</a>}</li>
         <li><a href="#related">{languages.map(l => <span class={'lang-'+l}>{labels.more[l]}</span>)}</a></li>
       </ol>
     </section>
+    {detail && <section id="photo-notes">
+      <h2>{languages.map(l => <span class={'lang-'+l}>{visitLabels.photoNotes[l]}</span>)}</h2>
+      {languages.map(l => <p class={'lang-'+l}>{detail.route[l]}</p>)}
+      <a href="#look">{languages.map(l => <span class={'lang-'+l}>{visitLabels.seePhoto[l]}</span>)}</a>
+    </section>}
     <section id="reviews"><h2>{languages.map(l => <span class={'lang-'+l}>{visitLabels.reviews[l]}</span>)}</h2>
       {rating && <p>{languages.map(l => <span class={'lang-'+l}><strong>{ratingText}</strong> · <a href={rating.source}>Google Travel</a> · {visitLabels.checked[l]} <time datetime={rating.checked}>{rating.checked}</time></span>)}</p>}
       <p><a href={map}>{languages.map(l => <span class={'lang-'+l}>{visitLabels.reviewLink[l]}</span>)}</a></p>
     </section>
     <section><h2>{languages.map(l => <span class={'lang-'+l}>{labels.faq[l]}</span>)}</h2>
-      <details open><summary>{languages.map(l => <span class={'lang-'+l}>{labels.q[l]}</span>)}</summary>
-      <div>{languages.map(l => <p class={'lang-'+l}>{group.advice[l]}</p>)}</div></details>
+      <details open><summary>{languages.map(l => <span class={'lang-'+l}>{detail?.questions.q[l] ?? labels.q[l]}</span>)}</summary>
+      <div>{languages.map(l => <p class={'lang-'+l}>{detail?.questions.a[l] ?? group.advice[l]}</p>)}</div></details>
       <details><summary>{languages.map(l => <span class={'lang-'+l}>{visitLabels.where[l]}</span>)}</summary>
         <div><p><a href={map}>{place.address} · {place.names.vi}</a></p></div>
       </details>
       <details><summary>{languages.map(l => <span class={'lang-'+l}>{visitLabels.price[l]}</span>)}</summary>
-        <div><p><a href="#visit">{languages.map(l => <span class={'lang-'+l}>{visitLabels.basics[l]}</span>)}</a></p></div>
+        <div><p>{[facts?.hours, facts?.fee].filter(Boolean).join(' · ')}{(facts?.hours || facts?.fee) && ' · '}
+          <a href={detail ? source : '#visit'}>{languages.map(l => <span class={'lang-'+l}>{detail ? labels.link[l] : visitLabels.basics[l]}</span>)}</a></p></div>
       </details>
       <details><summary>{languages.map(l => <span class={'lang-'+l}>{visitLabels.travelQ[l]}</span>)}</summary>
-        <div>{languages.map(l => <p class={'lang-'+l}>{group.route[l]}</p>)}</div>
+        <div>{detail ? <p><a href={directions}>{languages.map(l => <span class={'lang-'+l}>{visitLabels.travel[l]}</span>)}</a> · {place.address}</p> :
+          languages.map(l => <p class={'lang-'+l}>{group.route[l]}</p>)}</div>
       </details>
       <details><summary>{languages.map(l => <span class={'lang-'+l}>{visitLabels.onward[l]}</span>)}</summary>
-        <div><p><a href="#related">{languages.map(l => <span class={'lang-'+l}>{labels.more[l]}</span>)}</a></p></div>
+        <div><p>{detail && related.slice(0,2).map((stop, i) => <>{i > 0 && ' · '}<a href={'/nearby/'+stop.slug+'/'}>{languages.map(l => <span class={'lang-'+l}>{stop.names[l]}</span>)}</a></>)}{!detail && <a href="#related">{languages.map(l => <span class={'lang-'+l}>{labels.more[l]}</span>)}</a>}</p></div>
       </details>
       <a href={group.url}>{languages.map(l => <span class={'lang-'+l}>{labels.link[l]}</span>)}</a>
     </section>

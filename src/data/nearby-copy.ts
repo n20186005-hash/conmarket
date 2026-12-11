@@ -90,6 +90,9 @@ export const nearbyGroups = {
 };
 
 export const visitLabels = {
+  photoNotes: line('Góc chụp và chi tiết nên xem','Photo spots and details','拍照机位与观察重点','촬영 위치와 관찰 포인트'),
+  seePhoto: line('Xem ảnh địa điểm','See the site photo','查看实景照片','명소 실경 사진 보기'),
+
   basics: line('Thông tin tham quan','Visitor information','游览基本信息','방문 기본 정보'),
   address: line('Địa chỉ','Address','地址','주소'),
   management: line('Đơn vị phụ trách','Management','管理主体','관리 주체'),

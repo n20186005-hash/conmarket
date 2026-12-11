@@ -1,10 +1,12 @@
 ---
 import places from '../data/nearby.json';
-import {nearbyGroups as groups, labels, languages} from '../data/nearby-copy';
+import {nearbyGroups as groups, languages} from '../data/nearby-copy';
 ---
 <section class="nearby-shelf" id="nearby">
   <div class="nearby-inner">
-    <h2 class="display">{languages.map(l => <span class={'lang-'+l}>{labels.nearby[l]}</span>)}</h2>
+    <h2 class="display">{languages.map(l => <span class={'lang-'+l}>{{
+      vi:'Tham quan quanh Chợ Cồn', en:'Places to visit from Con Market', zh:'昆市场周边游览', ko:'꼰 시장 주변 명소',
+    }[l]}</span>)}</h2>
     {Object.entries(groups).map(([key, group]) => <div class="nearby-group">
       <h3>{languages.map(l => <span class={'lang-'+l}>{group.title[l]}</span>)}</h3>
       <ul>{places.filter(p => p.group === key).map(p => <li><a href={'/nearby/'+p.slug+'/'}>{languages.map(l => <span class={'lang-'+l}>{p.names[l]}</span>)}</a></li>)}</ul>

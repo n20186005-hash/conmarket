@@ -4,6 +4,7 @@ type Localized = Record<Language, string>;
 interface Facts {
   source: string;
   manager?: Localized | string;
+  managerSource?: string;
   hours?: string;
   fee?: string;
 }
@@ -25,7 +26,15 @@ export const visitFacts: Record<string, Facts> = {
   'da-nang-museum': {source:'https://baotangdanang.vn/danh-cho-du-khach/thong-tin-can-biet',manager:museum,hours:'08:00–17:00'},
   'fine-arts-museum': {source:'https://baotangdanang.vn/thong-bao-gia-ve-tham-quan',manager:museum,hours:'08:00–17:00'},
   'dien-hai-citadel': {source:'https://baotangdanang.vn/gioi-thieu/chuc-nang-nhiem-vu',manager:museum},
-  'phap-lam-pagoda': {source:city+'web/dng/w/chua-phap-lam-i'},
+  'phap-lam-pagoda': {
+    source:city+'web/dng/w/chua-phap-lam-i',
+    manager:line('Ban Trị sự Giáo hội Phật giáo Việt Nam thành phố Đà Nẵng','Da Nang board of the Vietnam Buddhist Sangha','越南佛教教会岘港市理事会','베트남 불교 승가 다낭시 이사회'),
+    managerSource:'https://phatgiaodanang.vn/tin-tuc/hai-chau-ban-tri-su-to-chuc-hoi-nghi-tong-ket-hoat-dong-phat-su-nam-2025.html',
+  },
+  'cao-dai-temple': {
+    source:'https://cttdt.danangportal.gov.vn/en/web/dng/w/hoi-thanh-truyen-giao-cao-dai-da-nang-i',
+    manager:line('Hội thánh Truyền giáo Cao Đài','Cao Đài Missionary Church','高台教传教教会','까오다이 선교 교단'),
+  },
   'ho-chi-minh-museum': {source:'https://baotanghochiminh.vn/bao-tang-ho-chi-minh-chi-nhanh-quan-khu-5.htm',manager:line('Bảo tàng Hồ Chí Minh, Chi nhánh Quân khu 5','Ho Chi Minh Museum, Military Region 5 Branch','胡志明博物馆第五军区分馆','호찌민 박물관 제5군구 분관')},
   'dragon-bridge': {source:tourism+'places-to-visit/dragon-bridge'},
   'han-river-bridge': {source:tourism+'cac-cay-cau/cau-quay-song-han'},
@@ -42,7 +51,12 @@ export const visitFacts: Record<string, Facts> = {
   'nam-o-reef': {source:'https://visitdanang.travel/vi/ran-nam-o'},
   'hai-van-gate': {source:'https://bvhttdl.gov.vn/da-nang-thanh-lap-ban-quan-ly-khu-di-tich-va-du-lich-hai-van-quan-621528.htm',manager:line('Ban quản lý khu di tích và du lịch Hải Vân Quan','Hải Vân Gate Heritage and Tourism Management Board','海云关遗址与旅游管理委员会','하이반 관문 유적·관광 관리위원회')},
   'ba-na-hills': {source:'https://sunworld.vn/vi/banahills/cam-nang-du-lich/cam-nang-du-lich-ba-na-hills',manager:'Sun World Ba Na Hills'},
-  'than-tai-hot-springs': {source:'https://govietnam.travel/destination/suoi-khoang-nong-nui-than-tai-park/'},
+  'than-tai-hot-springs': {
+    source:'https://nuithantai.vn/gioi-thieu-nui-than-tai/',
+    manager:'Công ty Cổ phần DHC Suối Đôi',
+    managerSource:'https://nuithantai.vn/dhc-suoi-doi-vinh-du-nhan-giay-khen-cua-so-van-hoa-the-thao-va-du-lich-da-nang/',
+  },
+  'an-bang-beach': {source:city+'web/dng/w/gia-co-bo-bien-dung-la-chan-ben-vung-cho-bo-bien-hoi-an'},
   'tra-que-village': {source:tariffs,hours:'08:00–18:00',fee:'35,000 VND'},
   'thanh-ha-pottery-village': {source:tariffs,hours:'08:00–17:30',fee:'35,000 VND'},
   'bay-mau-coconut-forest': {source:tariffs,hours:'08:00–18:00',fee:'30,000 VND'},

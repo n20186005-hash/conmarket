@@ -1,0 +1,954 @@
+{
+  "han-market": {
+    "background": {
+      "vi": "Chợ Hàn phát triển bên bến sông, nơi đường thủy gặp các phố buôn bán. Tòa chợ hai tầng tách các dãy thực phẩm và hàng khô ở dưới với khu vải vóc ở trên.",
+      "en": "The market grew beside the river landing where river traffic met the trading streets. Its two storeys divide food and dry goods below from fabric and clothing upstairs.",
+      "zh": "韩市场从河运码头旁的交易区发展而来。双层市场把楼下的食品干货与楼上的布料成衣分开。",
+      "ko": "한 시장은 배가 오가던 강나루와 상업 거리가 만나는 곳에서 성장했습니다. 아래층은 식품과 건어물, 위층은 원단과 의류 중심입니다."
+    },
+    "route": {
+      "vi": "Từ cửa Trần Phú, chọn một dãy hàng khô rồi quay về cầu thang chính. Chụp toàn cảnh từ chiếu nghỉ nếu lối đi thoáng.",
+      "en": "From Trần Phú, take one dried-goods aisle and loop back to the main stairs. Photograph the stalls from the landing when the passage is clear.",
+      "zh": "从陈富街入口穿过一条干货通道，再回到主楼梯。通行宽松时，可从楼梯平台拍摊位全景。",
+      "ko": "쩐푸 거리 입구에서 건어물 통로 한 줄을 둘러보고 중앙 계단으로 돌아오세요. 통행이 한산할 때 계단참에서 매대 전경을 찍어 보세요."
+    },
+    "questions": {
+      "q": {
+        "vi": "Mua vải ở đâu?",
+        "en": "Where are the fabric stalls?",
+        "zh": "布料摊在几楼？",
+        "ko": "원단 매대는 어디 있나요?"
+      },
+      "a": {
+        "vi": "Lên tầng trên, hỏi giá theo mét và xác nhận tiền công nếu đặt may.",
+        "en": "Go upstairs, ask the price per metre and confirm the tailoring charge before ordering.",
+        "zh": "上楼找布料摊，先问每米价格，若请人裁缝再确认工费。",
+        "ko": "위층에서 미터당 가격을 물어보고 맞춤 주문 전 재봉비를 확인하세요."
+      }
+    }
+  },
+  "danang-cathedral": {
+    "background": {
+      "vi": "Nhà thờ được xây vào thập niên 1920. Cửa vòm nhọn, tháp chuông cao và con gà chỉ hướng gió tạo nên dáng nhà thờ dễ nhận ra trên Trần Phú.",
+      "en": "The cathedral was built in the 1920s. Pointed arches, a tall bell tower and its rooster weather vane give it a recognisable profile on Trần Phú.",
+      "zh": "教堂建于 20 世纪 20 年代。尖拱、高钟塔和塔顶公鸡风向标，让它在陈富街上很容易辨认。",
+      "ko": "대성당은 1920년대에 지어졌습니다. 뾰족한 아치, 높은 종탑, 수탉 풍향계가 쩐푸 거리에서 눈에 띕니다."
+    },
+    "route": {
+      "vi": "Từ Chợ Hàn đi bộ về phía nam trên Trần Phú. Chụp từ đoạn vỉa hè có tầm nhìn trọn tháp; nhường cổng cho người dự lễ.",
+      "en": "Walk south on Trần Phú from Han Market. Find pavement with a full view of the tower and leave the gateway clear for worshippers.",
+      "zh": "从韩市场沿陈富街向南走。选能拍到完整钟塔的人行道位置，把正门通道留给做礼拜的人。",
+      "ko": "한 시장에서 쩐푸 거리를 따라 남쪽으로 걸으세요. 종탑 전체가 보이는 인도에서 찍고 예배객의 출입구를 비워 두세요."
+    },
+    "questions": {
+      "q": {
+        "vi": "Có thể xem tháp khi cổng đóng không?",
+        "en": "Can I see the tower when the gate is closed?",
+        "zh": "大门关上时还能看到钟塔吗？",
+        "ko": "문이 닫혀도 종탑을 볼 수 있나요?"
+      },
+      "a": {
+        "vi": "Có, từ vỉa hè Trần Phú thấy mái và tháp chuông.",
+        "en": "Yes. The roof and bell tower are visible from the Trần Phú pavement.",
+        "zh": "可以，从陈富街人行道仍看得到屋顶和钟塔。",
+        "ko": "네. 쩐푸 거리 인도에서 지붕과 종탑을 볼 수 있습니다."
+      }
+    }
+  },
+  "da-nang-museum": {
+    "background": {
+      "vi": "Cơ sở trung tâm nằm trong tòa nhà hành chính cũ giữa Trần Phú và Bạch Đằng. Sự chuyển đổi từ công sở sang bảo tàng cũng là một phần câu chuyện đô thị của Đà Nẵng.",
+      "en": "The central branch occupies a former administrative building between Trần Phú and Bạch Đằng. Its adaptation into a museum is itself part of the city’s story.",
+      "zh": "中心馆由陈富街与白藤街之间的旧行政建筑改建。建筑从办公场所变为博物馆，本身就是岘港城市史的一部分。",
+      "ko": "중심 분관은 쩐푸와 박당 거리 사이의 옛 행정 건물에 있습니다. 관공서가 박물관으로 바뀐 과정도 도시 역사의 한 부분입니다."
+    },
+    "route": {
+      "vi": "Đến số 31 Trần Phú, xem sơ đồ rồi chọn phần lịch sử đô thị trước. Chụp mặt đứng từ khoảng sân có đủ chiều lùi.",
+      "en": "Enter at 31 Trần Phú, check the plan and start with urban history. Use the courtyard for enough space to photograph the facade.",
+      "zh": "从陈富街 31 号入馆，先读楼层图，再看城市史展区。拍外墙时在庭院适当后退，留出完整取景空间。",
+      "ko": "쩐푸 거리 31번으로 들어가 안내도를 보고 도시 역사 전시부터 보세요. 건물 정면은 마당에서 뒤로 물러나 찍으면 좋습니다."
+    },
+    "questions": {
+      "q": {
+        "vi": "Cơ sở này ở đường nào?",
+        "en": "Which street is this branch on?",
+        "zh": "中心馆从哪条街进去？",
+        "ko": "본관은 어느 거리에 있나요?"
+      },
+      "a": {
+        "vi": "Đặt điểm đến 31 Trần Phú ở Hải Châu để đến cơ sở trung tâm.",
+        "en": "Set your destination to 31 Trần Phú in Hải Châu for the central branch.",
+        "zh": "把地图目的地设为海洲的陈富街 31 号，即可抵达中心馆。",
+        "ko": "하이쩌우 쩐푸 거리 31번을 목적지로 설정하면 중심 분관에 도착합니다."
+      }
+    }
+  },
+  "fine-arts-museum": {
+    "background": {
+      "vi": "Bảo tàng mỹ thuật được thành lập năm 2014 để sưu tầm và giới thiệu nghệ thuật miền Trung và Tây Nguyên. Tranh sơn mài và mỹ thuật dân gian cho thấy hai cách sử dụng chất liệu khác nhau.",
+      "en": "Founded in 2014, the museum collects and presents art from central Vietnam and the Central Highlands. Lacquer painting and folk art offer different ways to read the materials on display.",
+      "zh": "美术馆于 2014 年成立，收藏与展示越南中部和西原地区艺术。漆画与民间艺术适合放在一起比较材质和工艺。",
+      "ko": "미술관은 2014년에 설립돼 베트남 중부와 중부 고원 예술을 수집하고 전시합니다. 옻칠 회화와 민속 미술은 재료를 다루는 방식이 다릅니다."
+    },
+    "route": {
+      "vi": "Xuống xe ở 78 Lê Duẩn. Chọn một nhóm tranh và một nhóm đồ thủ công; thử nhìn nghiêng mặt sơn để thấy độ bóng và các lớp màu.",
+      "en": "Get off at 78 Lê Duẩn. Pick one group of paintings and one of craft objects. Look obliquely at the lacquer to see its sheen and layers of colour.",
+      "zh": "在黎笋街 78 号下车。各选一组绘画和工艺品细看，再侧身观察漆面的反光和色层。",
+      "ko": "레주언 거리 78번에서 내리세요. 회화와 공예를 한 그룹씩 보고 옻칠 표면을 비스듬히 바라보며 광택과 색층을 확인하세요."
+    },
+    "questions": {
+      "q": {
+        "vi": "Nếu chỉ chọn một chất liệu thì xem gì?",
+        "en": "What should I see if I focus on one medium?",
+        "zh": "只选一种媒材的话看什么？",
+        "ko": "한 가지 재료만 집중해서 본다면 무엇이 좋나요?"
+      },
+      "a": {
+        "vi": "Chọn tranh sơn mài và đọc nhãn để đối chiếu chất nền, bề mặt và màu.",
+        "en": "Choose lacquer paintings and use the labels to compare the support, surface and colours.",
+        "zh": "选漆画，结合展签比较底材、漆面与颜色。",
+        "ko": "옻칠 회화를 고르고 작품 설명을 보며 바탕과 표면, 색을 비교하세요."
+      }
+    }
+  },
+  "dien-hai-citadel": {
+    "background": {
+      "vi": "Thành Điện Hải bắt đầu là một đồn đất năm 1813 dưới triều Gia Long. Thành gắn với cuộc kháng chiến chống liên quân Pháp – Tây Ban Nha từ năm 1858.",
+      "en": "Điện Hải began as an earthen fort in 1813 under Gia Long. It is associated with resistance to the French–Spanish forces from 1858.",
+      "zh": "奠海城始于嘉隆年间 1813 年的土堡，与 1858 年起抵抗法国、西班牙联军的历史相关。",
+      "ko": "디엔하이 성채는 자롱 재위기인 1813년 흙으로 쌓은 요새에서 시작됐고, 1858년부터 프랑스·스페인 연합군에 맞선 항전과 관련이 있습니다."
+    },
+    "route": {
+      "vi": "Bắt đầu tại cổng Trần Phú. Từ lối dành cho khách, chụp chéo tường gạch và hào để thấy kết cấu phòng thủ.",
+      "en": "Start at the Trần Phú gate. From the visitor path, frame the brick wall and moat at an angle to show the defensive layout.",
+      "zh": "从陈富街一侧入口出发，在游客通道斜拍砖墙和壕沟，能看清防御布局。",
+      "ko": "쩐푸 거리 입구에서 시작하세요. 방문객 통로에서 벽돌 성벽과 해자를 비스듬히 담으면 방어 구조가 잘 보입니다."
+    },
+    "questions": {
+      "q": {
+        "vi": "Xem gì để hiểu công sự?",
+        "en": "What helps explain the fortification?",
+        "zh": "从哪里看懂防御工事？",
+        "ko": "방어 시설은 어디를 보면 이해할 수 있나요?"
+      },
+      "a": {
+        "vi": "Nhìn tường và hào trong cùng một khung để thấy khoảng cách giữa hai tuyến.",
+        "en": "Look at the wall and moat together to see the spacing between the two lines.",
+        "zh": "把城墙和壕沟放在同一视野里，看两道防线之间的距离。",
+        "ko": "성벽과 해자를 함께 바라보며 두 방어선 사이 간격을 살펴보세요."
+      }
+    }
+  },
+  "phap-lam-pagoda": {
+    "background": {
+      "vi": "Chùa khởi đầu là hội quán Phật giáo vào thập niên 1930. Kiến trúc sư Đặng Cao Đệ thiết kế chính điện theo lối Á Đông.",
+      "en": "The pagoda began as a Buddhist association hall in the 1930s. Architect Đặng Cao Đệ designed the main hall in an East Asian style.",
+      "zh": "法林寺前身是 20 世纪 30 年代的佛教会馆，正殿由建筑师邓高第按东亚传统样式设计。",
+      "ko": "팝람 사원은 1930년대 불교 회관으로 시작했습니다. 건축가 당까오데가 동아시아 양식으로 법당을 설계했습니다."
+    },
+    "route": {
+      "vi": "Từ Chợ Cồn đi dọc Ông Ích Khiêm. Đứng ở mép sân để thấy cổng, tượng và mái chính điện theo chiều sâu.",
+      "en": "Follow Ông Ích Khiêm from Con Market. From the courtyard edge, line up the gate, statue and main roof in depth.",
+      "zh": "从昆市场沿翁益谦街走。在庭院边缘取景，把门楼、佛像和正殿屋顶排入同一条视线。",
+      "ko": "꼰 시장에서 옹익키엠 거리를 따라가세요. 마당 가장자리에서 문과 불상, 법당 지붕이 층을 이루는 구도를 찾아보세요."
+    },
+    "questions": {
+      "q": {
+        "vi": "Đi bộ từ chợ bằng phố nào?",
+        "en": "Which street connects the market to the pagoda?",
+        "zh": "从市场沿哪条街走到寺院？",
+        "ko": "시장에서 사찰까지 어느 길로 걷나요?"
+      },
+      "a": {
+        "vi": "Ra lối Ông Ích Khiêm và theo phố đến biển số 574.",
+        "en": "Use the Ông Ích Khiêm exit and follow the street to number 574.",
+        "zh": "从翁益谦街一侧出市场，沿街走到 574 号。",
+        "ko": "옹익키엠 거리 쪽으로 나와 574번까지 걸으세요."
+      }
+    }
+  },
+  "cao-dai-temple": {
+    "background": {
+      "vi": "Thánh thất là nơi hành lễ của cộng đồng Cao Đài. Hai tháp và biểu tượng Thiên Nhãn giúp đọc mặt tiền từ ngoài cổng.",
+      "en": "The temple serves the Cao Đài community. Twin towers and the Divine Eye distinguish the facade when viewed from the gate.",
+      "zh": "这里是高台教社群的礼拜场所。在入口处可辨认立面的双塔与天眼标志。",
+      "ko": "이곳은 까오다이 교단의 예배 공간입니다. 문 밖에서 정면의 쌍탑과 천안 문양을 볼 수 있습니다."
+    },
+    "route": {
+      "vi": "Xuống xe trên Hải Phòng, quan sát từ cổng. Hỏi người trực về khu khách được vào và giờ hành lễ trước khi chụp bên trong.",
+      "en": "Get off on Hải Phòng and start at the gate. Ask the attendant where visitors may enter and whether worship is under way before photographing indoors.",
+      "zh": "在海防街下车，从正门看起。进室内拍照前先问值守人员游客可进入的范围，以及是否正在礼拜。",
+      "ko": "하이퐁 거리에서 내려 문 앞부터 살펴보세요. 실내 촬영 전에 출입 가능한 구역과 예배 여부를 관리인에게 물어보세요."
+    },
+    "questions": {
+      "q": {
+        "vi": "Khách nên dừng ở đâu lúc hành lễ?",
+        "en": "Where should visitors stand during worship?",
+        "zh": "礼拜进行时游客可以在哪里停留？",
+        "ko": "예배 중 방문객은 어디에 머물러야 하나요?"
+      },
+      "a": {
+        "vi": "Đứng ở ngoài cổng hoặc theo chỗ người trực hướng dẫn.",
+        "en": "Stay outside the gate or in the area indicated by the attendant.",
+        "zh": "可留在门外，或按值守人员指引前往指定位置。",
+        "ko": "입구 밖이나 관리인이 안내하는 구역에 머무르세요."
+      }
+    }
+  },
+  "ho-chi-minh-museum": {
+    "background": {
+      "vi": "Chi nhánh Quân khu 5 được khởi công năm 1976. Nhà sàn, vườn và ao cá tái hiện bố cục nơi ở và làm việc của Hồ Chí Minh.",
+      "en": "Construction of the Military Region 5 branch began in 1976. The stilt house, garden and pond recreate the layout of Hồ Chí Minh’s living and working quarters.",
+      "zh": "第五军区分馆于 1976 年动工。高脚屋、庭园和鱼池复现胡志明居住与工作场所的布局。",
+      "ko": "제5군구 분관은 1976년 착공했습니다. 고상가옥과 정원, 연못은 호찌민의 거주 및 집무 공간 배치를 재현합니다."
+    },
+    "route": {
+      "vi": "Tìm cổng số 1 Duy Tân. Đi từ nhà trưng bày ra ao và đứng bên lối đi để lấy cả nhà sàn lẫn mặt nước.",
+      "en": "Use the gate at 1 Duy Tân. Walk from the galleries to the pond and frame the stilt house and water from the path.",
+      "zh": "认准维新街 1 号入口。从展厅走到鱼池，在步道上把高脚屋和水面一同拍入。",
+      "ko": "주이떤 거리 1번 입구를 이용하세요. 전시관에서 연못으로 나와 산책로에서 고상가옥과 수면을 함께 담아 보세요."
+    },
+    "questions": {
+      "q": {
+        "vi": "Có phần tham quan ngoài trời không?",
+        "en": "Is there an outdoor section?",
+        "zh": "有室外展区吗？",
+        "ko": "야외 구역이 있나요?"
+      },
+      "a": {
+        "vi": "Có, nhà sàn, vườn và ao nằm trong khu trưng bày ngoài trời.",
+        "en": "Yes. The stilt house, garden and pond are in the outdoor section.",
+        "zh": "有，高脚屋、庭园和鱼池属于室外展区。",
+        "ko": "네. 야외 구역에는 고상가옥과 정원, 연못이 있습니다."
+      }
+    }
+  },
+  "dragon-bridge": {
+    "background": {
+      "vi": "Cầu Rồng mở năm 2013. Thân rồng chạy dọc nhịp cầu, vừa tạo dáng nhận diện vừa nối trung tâm với bờ đông.",
+      "en": "Dragon Bridge opened in 2013. The dragon follows the span, giving a distinctive profile to the crossing from downtown to the east bank.",
+      "zh": "龙桥于 2013 年开放，龙形结构沿桥跨延伸，使连接市中心和东岸的桥梁形成鲜明轮廓。",
+      "ko": "용다리는 2013년 개통했습니다. 다리 위로 이어지는 용 형상이 도심과 동안을 잇는 교량의 독특한 윤곽을 만듭니다."
+    },
+    "route": {
+      "vi": "Đi đến đầu cầu phía Bạch Đằng để chụp thân rồng; muốn thấy đầu rồng, qua bờ đông và đứng ngoài luồng giao thông quanh khu biểu diễn.",
+      "en": "Use the Bạch Đằng end to photograph the body. For the head, cross to the east bank and stand clear of traffic around the show area.",
+      "zh": "从白藤街一端拍龙身。想拍龙头可到东岸，选演出区旁远离车流的地方。",
+      "ko": "박당 거리 쪽에서 용의 몸체를 찍으세요. 머리를 보려면 동안으로 건너가 공연 구역 주변의 차량 통행에서 벗어난 곳에 서세요."
+    },
+    "questions": {
+      "q": {
+        "vi": "Ngày không có biểu diễn nên đứng ở đâu?",
+        "en": "Where should I go on a night without a show?",
+        "zh": "没有演出时去哪里观景？",
+        "ko": "공연이 없는 밤에는 어디에서 보나요?"
+      },
+      "a": {
+        "vi": "Đi dọc bờ tây Bạch Đằng để ngắm cả thân cầu khi lên đèn.",
+        "en": "Walk along the Bạch Đằng west bank to see the full span lit up.",
+        "zh": "沿白藤街一侧的西岸步道走，亮灯后可看见完整桥身。",
+        "ko": "박당 거리 쪽 서안 산책로에서 조명이 켜진 다리 전체를 보세요."
+      }
+    },
+    "stewardship": {
+      "vi": "Đội vận hành cầu hầm thuộc Công ty Cổ phần Cầu đường Đà Nẵng vận hành và bảo dưỡng hệ thống phun lửa, phun nước.",
+      "en": "The bridge and tunnel team of Da Nang Bridge and Road Joint Stock Company operates and maintains the fire and water equipment.",
+      "zh": "龙桥的喷水喷火装置由岘港桥路股份公司的桥隧运维团队操作和养护。",
+      "ko": "용다리의 불과 물 분사 장치는 다낭 교량도로 주식회사의 교량·터널 운영팀이 운용하고 유지보수합니다."
+    },
+    "stewardshipSource": "https://nhandan.vn/video-theo-chan-nhung-nguoi-cham-rong-tai-thanh-pho-da-nang-post872165.html"
+  },
+  "han-river-bridge": {
+    "background": {
+      "vi": "Cầu Sông Hàn khánh thành năm 2000. Nhịp giữa xoay quanh trụ để mở luồng cho tàu, đặc điểm dễ thấy khi nhìn dọc theo sông.",
+      "en": "The Han River Bridge opened in 2000. Its central span pivots on a pier to clear a channel for boats, a feature you can read from the waterfront.",
+      "zh": "韩江桥于 2000 年落成，中央桥跨绕桥墩转动，为船只腾出航道。从岸边可看清这套结构。",
+      "ko": "한강 다리는 2000년에 개통했습니다. 중앙 경간이 교각을 축으로 회전해 선박 통로를 열며, 강변에서 구조를 살펴볼 수 있습니다."
+    },
+    "route": {
+      "vi": "Từ Lê Duẩn xuống lối Bạch Đằng, bước lùi dọc bờ cho tới khi thấy trụ giữa tách khỏi các nhịp bên trong khung hình.",
+      "en": "From Lê Duẩn join the Bạch Đằng path and move along the bank until the central pier reads separately from the side spans in your frame.",
+      "zh": "从黎笋街进入白藤街步道，沿江移动到画面能分清中央桥墩与两侧桥跨的位置。",
+      "ko": "레주언 거리에서 박당 산책로로 나와 중앙 교각과 양쪽 경간이 구분되는 지점까지 강변을 걸으세요."
+    },
+    "questions": {
+      "q": {
+        "vi": "Nhận ra nhịp xoay bằng cách nào?",
+        "en": "How can I identify the swing span?",
+        "zh": "怎么认出旋转桥跨？",
+        "ko": "회전 경간을 어떻게 찾나요?"
+      },
+      "a": {
+        "vi": "Tìm trụ ngay dưới giữa cầu rồi nhìn đoạn nhịp nằm trên trụ đó.",
+        "en": "Find the pier beneath the centre and look at the span resting on it.",
+        "zh": "先找桥中央下方的桥墩，再看支承在它上面的桥跨。",
+        "ko": "다리 한가운데 아래의 교각을 찾고 그 위에 놓인 경간을 보세요."
+      }
+    },
+    "stewardship": {
+      "vi": "Công ty Cổ phần Cầu đường Đà Nẵng đã thực hiện công tác quản lý và bảo trì kỹ thuật cầu.",
+      "en": "Da Nang Bridge and Road Joint Stock Company has carried out technical management and maintenance of the bridge.",
+      "zh": "岘港桥路股份公司参与了这座桥的技术管理和养护。",
+      "ko": "다낭 교량도로 주식회사가 이 다리의 기술 관리와 유지보수를 수행해 왔습니다."
+    },
+    "stewardshipSource": "https://cauduongdanang.com.vn/tin-tuc/tin-chuyen-nganh/231-kiem-tra-bao-duong-cau-bang-xe-chuyen-dung.html"
+  },
+  "tran-thi-ly-bridge": {
+    "background": {
+      "vi": "Cầu Trần Thị Lý hiện nay mở năm 2013. Trụ nghiêng và các bó cáp mở như cánh buồm cho thấy cách cầu dây văng vượt sông.",
+      "en": "The present Trần Thị Lý Bridge opened in 2013. Its slanted pylon and sail-like cables show how a cable-stayed bridge crosses the river.",
+      "zh": "现今的陈氏理桥于 2013 年开放。倾斜桥塔与帆形展开的拉索展现了斜拉桥的跨江结构。",
+      "ko": "현재의 쩐티리 다리는 2013년에 개통했습니다. 기울어진 주탑과 돛처럼 펼쳐진 케이블에서 사장교 구조를 볼 수 있습니다."
+    },
+    "route": {
+      "vi": "Chọn bờ sông thay vì nút giao dưới cầu. Từ xa, dịch chuyển cho đến khi trụ nghiêng không trùng với đường chân trời của các tòa nhà.",
+      "en": "Choose the riverbank for your stop. Move along it until the slanted tower stands clear of the buildings in the background.",
+      "zh": "在江岸停留取景。沿岸换位置，直到斜塔在画面里与后方楼群分开。",
+      "ko": "강변을 촬영 지점으로 정하고 기울어진 주탑이 배경 건물과 겹치지 않는 곳을 찾으세요."
+    },
+    "questions": {
+      "q": {
+        "vi": "Đứng dưới cầu có thấy hình cánh buồm không?",
+        "en": "Can I see the sail shape directly underneath?",
+        "zh": "在桥下能看出帆形吗？",
+        "ko": "다리 아래에서 돛 모양이 보이나요?"
+      },
+      "a": {
+        "vi": "Từ xa dọc bờ sông dễ thấy cả trụ và đường cáp hơn.",
+        "en": "Move farther along the bank to see the tower and the fan of cables together.",
+        "zh": "沿江岸退远些，更容易把斜塔和展开的拉索看全。",
+        "ko": "강변을 따라 조금 멀어지면 주탑과 부채꼴 케이블이 함께 보입니다."
+      }
+    },
+    "stewardship": {
+      "vi": "Công ty Cổ phần Cầu đường Đà Nẵng đã thực hiện công tác quản lý và bảo trì kỹ thuật cầu.",
+      "en": "Da Nang Bridge and Road Joint Stock Company has carried out technical management and maintenance of the bridge.",
+      "zh": "岘港桥路股份公司参与了这座桥的技术管理和养护。",
+      "ko": "다낭 교량도로 주식회사가 이 다리의 기술 관리와 유지보수를 수행해 왔습니다."
+    },
+    "stewardshipSource": "https://cauduongdanang.com.vn/tin-tuc/tin-chuyen-nganh/231-kiem-tra-bao-duong-cau-bang-xe-chuyen-dung.html"
+  },
+  "thuan-phuoc-bridge": {
+    "background": {
+      "vi": "Cầu Thuận Phước mở năm 2009 ở cửa sông Hàn. Hai tháp, cáp chính và dây treo thẳng đứng tạo dáng cầu treo rõ rệt.",
+      "en": "Thuận Phước opened in 2009 at the mouth of the Han River. Two towers, sweeping main cables and vertical hangers make its suspension design easy to identify.",
+      "zh": "顺福桥于 2009 年在韩江河口开放。双塔、弧形主缆和成排竖吊索构成清晰的悬索桥轮廓。",
+      "ko": "투언프억 다리는 2009년 한강 하구에 개통했습니다. 두 주탑과 굽은 주케이블, 수직 행어가 현수교의 윤곽을 보여 줍니다."
+    },
+    "route": {
+      "vi": "Đi xe tới khu ven sông phía bắc trung tâm. Chụp rộng từ bờ để lấy đủ hai tháp và phần nước hướng ra vịnh.",
+      "en": "Ride north of downtown to the waterfront. Use a wide view from the bank to fit both towers and the water toward the bay.",
+      "zh": "乘车到市中心北侧江岸，从岸边用广角拍全两座桥塔及向海湾展开的水面。",
+      "ko": "도심 북쪽 강변까지 차량으로 이동하세요. 강둑에서 넓게 잡아 두 주탑과 만으로 이어지는 수면을 담으세요."
+    },
+    "questions": {
+      "q": {
+        "vi": "Nên đi từ trung tâm thế nào?",
+        "en": "How should I get here from downtown?",
+        "zh": "从市中心怎么来？",
+        "ko": "도심에서 어떻게 오나요?"
+      },
+      "a": {
+        "vi": "Đi xe về phía cửa sông và xuống ở lối ven bờ công cộng.",
+        "en": "Take a ride toward the river mouth and get off at a public waterfront access.",
+        "zh": "乘车向河口方向走，在公共江边通道下车。",
+        "ko": "차량으로 하구 쪽으로 가 공공 강변 통로에서 내리세요."
+      }
+    },
+    "stewardship": {
+      "vi": "Công ty Cổ phần Cầu đường Đà Nẵng đã thực hiện công tác quản lý và bảo trì kỹ thuật cầu.",
+      "en": "Da Nang Bridge and Road Joint Stock Company has carried out technical management and maintenance of the bridge.",
+      "zh": "岘港桥路股份公司参与了这座桥的技术管理和养护。",
+      "ko": "다낭 교량도로 주식회사가 이 다리의 기술 관리와 유지보수를 수행해 왔습니다."
+    },
+    "stewardshipSource": "https://cauduongdanang.com.vn/tin-tuc/tin-chuyen-nganh/231-kiem-tra-bao-duong-cau-bang-xe-chuyen-dung.html"
+  },
+  "love-bridge": {
+    "background": {
+      "vi": "Cầu Tình Yêu là sàn đi bộ nhô ra sông trong khu bến phía đông. Dãy cột đèn trái tim tạo đường dẫn về phía đường chân trời bờ tây.",
+      "en": "Love Bridge is a pedestrian deck projecting from the east-bank marina. Its heart-shaped lamps lead the eye toward the west-bank skyline.",
+      "zh": "爱情桥是从东岸码头伸向韩江的步行栈台。成排心形灯把视线引向西岸天际线。",
+      "ko": "사랑의 다리는 동안 선착장 쪽에서 강으로 뻗은 보행 데크입니다. 하트 조명이 서쪽 강변 건물 쪽으로 시선을 이끕니다."
+    },
+    "route": {
+      "vi": "Từ Trần Hưng Đạo vào sàn đi bộ; chụp dọc hàng đèn từ mép bên để giữ lối đi thông thoáng.",
+      "en": "Enter the deck from Trần Hưng Đạo and frame the rows of lights from the side to keep the walkway clear.",
+      "zh": "从陈兴道街进栈台，在侧边沿灯柱取景，把中间留给行人。",
+      "ko": "쩐흥다오 거리에서 데크로 들어가 옆쪽에서 조명 줄을 찍고 가운데 통로를 비워 주세요."
+    },
+    "stewardship": {
+      "vi": "Sàn đi bộ nằm trong khu bến du thuyền DHC Marina.",
+      "en": "The walkway is part of the DHC Marina waterfront complex.",
+      "zh": "步行栈台位于 DHC Marina 游艇码头区内。",
+      "ko": "보행 데크는 DHC 마리나 수변 구역에 있습니다."
+    },
+    "stewardshipSource": "https://cttdt.danangportal.gov.vn/vi/web/dng/w/dhc-marina-ben-du-thuyen-da-nang-i",
+    "questions": {
+      "q": {
+        "vi": "Cầu hướng về bờ nào để chụp cảnh thành phố?",
+        "en": "Which way should I face for the city skyline?",
+        "zh": "拍市区天际线朝哪个方向？",
+        "ko": "도심 윤곽을 찍으려면 어느 쪽을 보나요?"
+      },
+      "a": {
+        "vi": "Từ mặt sàn nhìn về bờ tây, qua khoảng trống giữa các cột đèn.",
+        "en": "From the deck look west through a gap between the lamps.",
+        "zh": "站在栈台，透过灯柱之间的空隙朝西岸取景。",
+        "ko": "데크에서 조명 기둥 사이로 서쪽을 바라보세요."
+      }
+    }
+  },
+  "apec-park": {
+    "background": {
+      "vi": "Công viên mở rộng không gian công cộng ven sông gần bảo tàng Chăm. Mái đan thép uốn cong tạo một khoảng râm và tạo hình thay đổi theo góc nhìn.",
+      "en": "The park extends public riverside space near the Cham museum. Its curved steel lattice provides shade and changes profile from different angles.",
+      "zh": "公园扩展了占婆博物馆旁的江边公共空间。弧形钢格栅既遮荫，也会随视角改变轮廓。",
+      "ko": "이 공원은 참 조각 박물관 인근 강변의 공공 공간을 넓혔습니다. 곡선 철제 격자 지붕이 그늘을 만들고 보는 각도에 따라 윤곽이 달라집니다."
+    },
+    "route": {
+      "vi": "Từ đầu tây cầu Rồng đi về phía nam dọc Bạch Đằng. Chụp mái từ chân bậc hướng sông rồi đi lên để nhìn các lớp lưới giao nhau.",
+      "en": "Walk south along Bạch Đằng from Dragon Bridge’s west end. Frame the canopy from the riverside steps, then move up to see overlapping layers of lattice.",
+      "zh": "从龙桥西端沿白藤街向南。先在朝江一侧的台阶下拍顶篷，再上台阶看钢网怎样交叠。",
+      "ko": "용다리 서쪽 끝에서 박당 거리를 따라 남쪽으로 걸으세요. 강 쪽 계단 아래에서 지붕을 담고 올라가 격자가 겹치는 모습을 보세요."
+    },
+    "questions": {
+      "q": {
+        "vi": "Có thể ghép với bảo tàng Chăm không?",
+        "en": "Can I pair it with the Cham museum?",
+        "zh": "可以与占婆博物馆一起游览吗？",
+        "ko": "참 조각 박물관과 함께 볼 수 있나요?"
+      },
+      "a": {
+        "vi": "Có, dành giờ mở cửa cho bảo tàng rồi đi bộ ra công viên ven sông.",
+        "en": "Yes. Visit the museum during opening hours, then walk to the riverside park.",
+        "zh": "可以，先在开馆时段参观博物馆，再步行到江边公园。",
+        "ko": "네. 개관 시간에 박물관을 본 뒤 강변 공원으로 걸어가세요."
+      }
+    },
+    "stewardship": {
+      "vi": "Sau khi mở rộng, thành phố bàn giao công viên cho UBND quận Hải Châu lúc bấy giờ quản lý và vận hành.",
+      "en": "After the expansion, the city handed management and operation to the then Hải Châu district People’s Committee.",
+      "zh": "公园扩建后，岘港市将管理和运营移交给当时的海洲郡人民委员会。",
+      "ko": "공원 확장 후 다낭시는 당시 하이쩌우 군 인민위원회에 관리·운영을 인계했습니다."
+    },
+    "stewardshipSource": "https://baodanang.vn/ubnd-quan-hai-chau-quan-ly-va-van-hanh-cong-vien-apec-3181347.html"
+  },
+  "son-tra-night-market": {
+    "background": {
+      "vi": "Chợ đêm Sơn Trà chuyển sang khu đất gần đầu đông cầu Rồng và hoạt động trở lại năm 2025. Quầy thức ăn và hàng lưu niệm tập trung thành các lối đi bộ.",
+      "en": "Sơn Trà Night Market moved to a site near Dragon Bridge’s east end and resumed operation in 2025. Food and souvenir stalls line its walking aisles.",
+      "zh": "山茶夜市搬到龙桥东端附近的地块，并于 2025 年恢复营业。餐饮和纪念品摊沿步行通道排列。",
+      "ko": "선짜 야시장은 용다리 동안 인근 부지로 옮겨 2025년에 영업을 재개했습니다. 먹거리와 기념품 매대가 보행 통로를 따라 늘어서 있습니다."
+    },
+    "route": {
+      "vi": "Bắt đầu ở nút Lý Nam Đế – Mai Hắc Đế. Đi một vòng rồi chọn bàn; muốn chụp cảnh chợ, đứng ở cửa thay vì chặn lối giữa các quầy.",
+      "en": "Start at Lý Nam Đế and Mai Hắc Đế. Circle once before choosing a table. For a street scene, shoot from the entrance and leave the aisles clear.",
+      "zh": "从李南帝街与梅黑帝街交口进场，先绕一圈再找桌。拍夜市街景时可站入口侧边，留出摊间通道。",
+      "ko": "리남데와 마이학데 교차로에서 들어가 한 바퀴 돈 뒤 자리를 고르세요. 야시장 풍경은 입구 쪽에서 찍고 매대 사이 통로를 비워 주세요."
+    },
+    "questions": {
+      "q": {
+        "vi": "Hỏi giá hải sản thế nào?",
+        "en": "How should I check seafood prices?",
+        "zh": "点海鲜时怎么问价？",
+        "ko": "해산물 가격은 어떻게 확인하나요?"
+      },
+      "a": {
+        "vi": "Hỏi tính theo cân hay theo phần, rồi xác nhận tổng giá trước khi gọi.",
+        "en": "Ask whether the price is per weight or portion and confirm the total before ordering.",
+        "zh": "问清按重量还是按份计价，并在下单前确认总价。",
+        "ko": "무게당 가격인지 한 접시 가격인지 물어보고 주문 전에 총액을 확인하세요."
+      }
+    }
+  },
+  "east-sea-park": {
+    "background": {
+      "vi": "Công viên mở một khoảng rộng từ cuối trục Phạm Văn Đồng ra biển. Quảng trường, hàng dừa và tượng Mẹ Âu Cơ tạo các lớp cảnh quan từ phố đến bờ cát.",
+      "en": "The park opens the end of Phạm Văn Đồng Avenue to the sea. Its plaza, palm rows and Mother Âu Cơ statue create layers between city and beach.",
+      "zh": "公园把范文同街的尽头向海边敞开。广场、椰树和瓯姬母像在城市与沙滩之间形成层次。",
+      "ko": "팜반동 대로 끝의 공원이 바다로 열립니다. 광장과 야자수, 어우꺼 어머니상이 도심과 모래사장 사이에 층을 이룹니다."
+    },
+    "route": {
+      "vi": "Đi từ Võ Nguyên Giáp qua quảng trường rồi hướng ra biển. Quay lại chụp hàng dừa và phố từ lối lát gần mép cát.",
+      "en": "Cross the plaza from Võ Nguyên Giáp toward the sea. Turn back from the paved path near the sand to frame palms and city together.",
+      "zh": "从武元甲街穿过广场走向海边，再从沙滩边的铺装步道回拍椰树与城市。",
+      "ko": "보응우옌잡 거리에서 광장을 가로질러 바다로 가세요. 모래사장 가까운 포장길에서 돌아서 야자수와 도시를 함께 담으세요."
+    },
+    "questions": {
+      "q": {
+        "vi": "Chụp đường phố và biển trong một lượt được không?",
+        "en": "Can I photograph both the city and sea in one stop?",
+        "zh": "同一站能拍到城市和海吗？",
+        "ko": "한 곳에서 도시와 바다를 모두 찍을 수 있나요?"
+      },
+      "a": {
+        "vi": "Có, đi qua quảng trường, chụp hướng biển rồi quay lại phía đường Võ Nguyên Giáp.",
+        "en": "Yes. Cross the plaza, photograph the sea and then turn back toward Võ Nguyên Giáp.",
+        "zh": "可以，穿过广场先拍海，再转身朝武元甲街取景。",
+        "ko": "네. 광장을 지나 바다를 찍은 뒤 보응우옌잡 거리 쪽으로 돌아서 찍으세요."
+      }
+    }
+  },
+  "linh-ung-son-tra": {
+    "background": {
+      "vi": "Linh Ứng Bãi Bụt là quần thể chùa nhìn ra biển trên sườn Sơn Trà. Tượng Quan Âm cao và sân rộng liên kết nơi thờ tự với đường chân trời ven biển.",
+      "en": "Linh Ứng at Bãi Bụt is a seaward-facing temple complex on Sơn Trà’s slope. The tall Guanyin statue and open court connect the worship site to the coastal skyline.",
+      "zh": "拜佛滩灵应寺坐落在山茶半岛朝海的山坡。高大的观音像与开阔庭院把寺院和海岸天际线联系起来。",
+      "ko": "바이붓 영응사는 바다를 향한 선짜 반도 비탈의 사찰입니다. 높은 관음상과 열린 마당에서 해안 경관이 이어집니다."
+    },
+    "route": {
+      "vi": "Đi xe theo Hoàng Sa đến cổng Bãi Bụt. Từ sân ngoài chụp tượng cùng vịnh, rồi theo lối giữa các sân nếu khu hành lễ cho khách vào.",
+      "en": "Follow Hoàng Sa by road to the Bãi Bụt gate. Frame the statue with the bay from the outer court, then follow the courtyards where visitors are admitted.",
+      "zh": "乘车沿黄沙路到拜佛滩入口。从外围庭院把观音像与海湾一同取景，再沿开放的庭院通道参观。",
+      "ko": "차량으로 호앙사 도로를 따라 바이붓 입구에 가세요. 바깥 마당에서 관음상과 만을 담고 관람이 허용된 마당을 따라 이동하세요."
+    },
+    "stewardship": {
+      "vi": "Khu hành lễ theo hướng dẫn của nhà chùa. Đường tham quan bán đảo theo quy định của Ban Quản lý bán đảo Sơn Trà và các bãi biển du lịch Đà Nẵng.",
+      "en": "Temple staff set access to worship areas. Peninsula visitor roads are subject to rules from the Sơn Trà Peninsula and Da Nang Tourist Beaches Management Board.",
+      "zh": "礼拜区域按寺院指引参观。半岛的游客道路由山茶半岛与岘港旅游海滩管理委员会发布通行指引。",
+      "ko": "예배 구역은 사찰 안내를 따르세요. 반도 관광도로 이용은 선짜 반도 및 다낭 관광해변 관리위원회의 안내를 따릅니다."
+    },
+    "stewardshipSource": "https://sontra.danang.vn/index.php/quan-ly-va-khai-thac-du-lich-son-tra/",
+    "questions": {
+      "q": {
+        "vi": "Đây có phải chùa Linh Ứng ở Ngũ Hành Sơn không?",
+        "en": "Is this the Linh Ứng pagoda at the Marble Mountains?",
+        "zh": "这是五行山的灵应寺吗？",
+        "ko": "오행산의 영응사인가요?"
+      },
+      "a": {
+        "vi": "Tên điểm đến trên tuyến này là Linh Ứng Bãi Bụt, đường Hoàng Sa, bán đảo Sơn Trà.",
+        "en": "For this visit, select Linh Ứng Bãi Bụt on Hoàng Sa on the Sơn Trà Peninsula.",
+        "zh": "此行应选山茶半岛黄沙路的拜佛滩灵应寺。",
+        "ko": "이 코스에서는 선짜 반도 호앙사 도로의 바이붓 영응사를 선택하세요."
+      }
+    }
+  },
+  "dong-dinh-museum": {
+    "background": {
+      "vi": "Đồng Đình đặt các gian trưng bày gốm và ký ức đời sống trong một khu vườn trên sườn núi. Các căn nhà thấp nằm rải rác theo địa hình và tán cây.",
+      "en": "Đồng Đình places ceramics and objects of everyday life in a hillside garden. Low exhibition houses follow the terrain under the tree canopy.",
+      "zh": "同亭博物馆把陶器与生活记忆展品放在山坡园林里。低矮展屋顺着地势分布在树冠下。",
+      "ko": "동딘 박물관은 산비탈 정원에 도자기와 생활사 자료를 전시합니다. 낮은 전시 건물이 나무 아래 지형을 따라 흩어져 있습니다."
+    },
+    "route": {
+      "vi": "Xuống xe gần cổng bảo tàng trên Hoàng Sa. Theo đường vườn từ gian gần cổng lên các nhà bên sườn; chụp mái gỗ qua khoảng trống giữa các thân cây.",
+      "en": "Get off near the museum gate on Hoàng Sa. Follow the garden path from the first house uphill and frame the wooden roof through a gap between the trees.",
+      "zh": "在黄沙路博物馆入口附近下车。从靠门的展屋沿园径上坡，透过树干间的空隙拍木屋屋顶。",
+      "ko": "호앙사 도로의 박물관 입구에서 내리세요. 입구 쪽 전시관에서 정원길을 따라 올라가 나무 사이로 목조 지붕을 담아 보세요."
+    },
+    "questions": {
+      "q": {
+        "vi": "Nên ghé cùng chùa Bãi Bụt không?",
+        "en": "Can I visit it with Bãi Bụt Pagoda?",
+        "zh": "适合顺游拜佛滩灵应寺吗？",
+        "ko": "바이붓 사찰과 함께 방문할 수 있나요?"
+      },
+      "a": {
+        "vi": "Có, hai điểm cùng trên tuyến Hoàng Sa; dành thời gian riêng cho các nhà trưng bày.",
+        "en": "Yes. Both are on Hoàng Sa, with separate time needed for the museum’s exhibition houses.",
+        "zh": "适合，两处都在黄沙路一线，给博物馆几座展屋单独留一点时间。",
+        "ko": "네. 둘 다 호앙사 도로에 있고 박물관 전시관을 볼 시간을 따로 잡으면 좋습니다."
+      }
+    }
+  },
+  "ban-co-peak": {
+    "background": {
+      "vi": "Đỉnh Bàn Cờ là điểm nhìn cao trên bán đảo. Tượng người chơi cờ gợi tên đỉnh và tạo mốc để đọc đường bờ biển bên dưới.",
+      "en": "Bàn Cờ is a high viewpoint on the peninsula. The chess-player statue explains its name and gives the coastal panorama a foreground landmark.",
+      "zh": "棋盘峰是半岛上的高处观景点。下棋者塑像呼应峰名，也能作为海岸全景的前景。",
+      "ko": "반꺼 정상은 반도의 높은 전망 지점입니다. 장기를 두는 조각상이 지명과 연결되며 해안 전경의 앞쪽 기준점이 됩니다."
+    },
+    "route": {
+      "vi": "Hỏi chốt về đường và phương tiện được phép. Từ điểm dừng hợp lệ lên bậc đá; khi trời quang, lấy tượng ở tiền cảnh và đường cong bờ biển ở xa.",
+      "en": "Ask the checkpoint which route and vehicle are allowed. From the permitted stop, climb the steps. In clear weather frame the statue with the curving coast behind it.",
+      "zh": "先向检查站确认开放路段和车辆限制。从允许的落客点上石阶。晴朗时把塑像放在前景，远处带上海岸弧线。",
+      "ko": "통제소에서 허용 도로와 차량을 확인하세요. 허용된 하차 지점에서 계단을 올라 맑은 날에는 조각상 뒤로 굽은 해안을 담으세요."
+    },
+    "questions": {
+      "q": {
+        "vi": "Trời nhiều mây có nên lên đỉnh không?",
+        "en": "Should I go up when visibility is poor?",
+        "zh": "云雾重时还建议上山吗？",
+        "ko": "시야가 흐릴 때 정상에 올라가도 되나요?"
+      },
+      "a": {
+        "vi": "Chọn điểm ven biển nếu mây che tầm nhìn hoặc chốt tạm đóng tuyến.",
+        "en": "Choose a coastal stop if clouds obscure the view or the checkpoint has closed the route.",
+        "zh": "云层遮住视野或检查站关闭路线时，改游海岸景点。",
+        "ko": "구름에 시야가 가리거나 통제소가 노선을 닫으면 해안 명소를 고르세요."
+      }
+    }
+  },
+  "son-tra-banyan": {
+    "background": {
+      "vi": "Cây đa di sản nằm trong cảnh quan rừng Sơn Trà. Rễ khí sinh buông xuống, một số đã bén đất thành rễ chống, khiến tán trải rộng qua nhiều thân phụ.",
+      "en": "The heritage banyan stands in Sơn Trà’s forest. Aerial roots hang down and some have become prop roots, spreading the canopy across multiple subsidiary trunks.",
+      "zh": "遗产榕树位于山茶半岛林中。气根下垂，部分入土成为支柱根，使树冠跨过多根副干向外扩展。",
+      "ko": "유산 반얀나무는 선짜 숲에 있습니다. 내려온 공중뿌리 일부가 땅에 닿아 지지뿌리가 되면서 여러 줄기에 걸쳐 수관이 넓어졌습니다."
+    },
+    "route": {
+      "vi": "Chỉ đi tiếp khi chốt mở tuyến. Đứng trên lối dành cho khách, chụp theo chiều dọc một cặp rễ buông và rễ chống để thấy hai giai đoạn.",
+      "en": "Continue only when the checkpoint has opened the route. From the visitor path, frame a hanging root alongside a prop root to compare stages of growth.",
+      "zh": "检查站开放路线时再前往。站在游客通道，把悬垂气根与已落地的支柱根拍在同一画面中。",
+      "ko": "통제소에서 길이 열린 경우 방문하세요. 관람로에서 공중에 매달린 뿌리와 땅에 닿은 뿌리를 함께 담아 비교하세요."
+    },
+    "questions": {
+      "q": {
+        "vi": "Nên quan sát bộ rễ từ đâu?",
+        "en": "Where can I look at the roots?",
+        "zh": "从哪里观察根系？",
+        "ko": "뿌리는 어디서 관찰하면 좋나요?"
+      },
+      "a": {
+        "vi": "Từ lối khách, nhìn cả phần rễ còn treo và phần đã cắm xuống đất.",
+        "en": "From the visitor path look for roots that still hang and those that have reached the soil.",
+        "zh": "沿游客通道观察还悬着的气根，以及已经落地的根。",
+        "ko": "관람로에서 아직 매달린 뿌리와 흙에 닿은 뿌리를 함께 보세요."
+      }
+    }
+  },
+  "nam-o-reef": {
+    "background": {
+      "vi": "Rạn Nam Ô nằm cạnh làng biển có nghề làm nước mắm. Cảnh quan đổi theo triều: nước rút để lộ các gờ đá và vũng nước giữa rạn.",
+      "en": "Nam Ô Reef lies beside a fishing village known for fish sauce. The landscape changes with the tide as falling water reveals rock shelves and pools.",
+      "zh": "南乌礁滩紧邻以鱼露工艺闻名的渔村。退潮后露出石脊和礁间水洼，岸景随潮位变化。",
+      "ko": "남오 암초는 액젓으로 알려진 어촌 곁에 있습니다. 썰물이면 바위 단차와 바위 사이 웅덩이가 드러납니다."
+    },
+    "route": {
+      "vi": "Đặt xe tới lối xuống gần làng Nam Ô. Khi triều xuống, chụp thấp từ nền chắc để thấy lớp đá, vũng nước và đường chân trời.",
+      "en": "Set your drop-off to the shore access near Nam Ô village. At low tide, shoot from low on firm ground to layer the rocks, pools and horizon.",
+      "zh": "把落客点设在南乌村附近的海岸入口。退潮时从稳固地面低位取景，让礁石、水洼与天际线形成层次。",
+      "ko": "남오 마을 인근 해안 입구에서 내리세요. 썰물 때 단단한 지면에서 낮은 각도로 암초와 웅덩이, 수평선을 함께 담으세요."
+    },
+    "questions": {
+      "q": {
+        "vi": "Lúc nào dễ thấy mặt rạn?",
+        "en": "When are the rock shelves easiest to see?",
+        "zh": "什么时候容易看到礁面？",
+        "ko": "암초 표면은 언제 잘 보이나요?"
+      },
+      "a": {
+        "vi": "Lúc triều thấp dễ thấy rạn hơn. Giữ khoảng cách nếu nước đang lên hoặc sóng tạt.",
+        "en": "Low tide exposes more of the reef. Give it space if the tide is rising or waves are washing over it.",
+        "zh": "低潮时露出的礁面更多。涨潮或浪打上礁石时，从岸上保持距离观察。",
+        "ko": "썰물에 바위가 더 많이 드러납니다. 밀물이 들거나 파도가 바위를 덮으면 떨어져 관찰하세요."
+      }
+    }
+  },
+  "hai-van-gate": {
+    "background": {
+      "vi": "Hải Vân Quan là cửa ải thời Nguyễn dựng trên yên đèo, nơi tuyến đường Bắc – Nam vượt dãy núi. Cổng cuốn và tường đá cho thấy vai trò kiểm soát đường qua đèo.",
+      "en": "Hải Vân Gate is a Nguyễn-era fortification where the north–south route crosses the saddle. Its arched gateways and stone walls show how the pass was controlled.",
+      "zh": "海云关是阮朝设在山口的关隘，扼守南北道路越岭处。拱门和石墙可看出昔日如何控制通道。",
+      "ko": "하이반 관문은 남북 도로가 고갯마루를 넘는 곳에 세운 응우옌 왕조의 관문입니다. 아치형 문과 석벽에서 통행로 통제 방식을 볼 수 있습니다."
+    },
+    "route": {
+      "vi": "Đi đường đèo tới bãi đỗ trên đỉnh, đi bộ tới cổng. Chụp chéo từ khu khách được vào để giữ cổng đá và đường đèo trong cùng khung.",
+      "en": "Use the pass road to the summit parking area and walk to the gate. From an open visitor area, shoot at an angle to fit the stone gate and road in one frame.",
+      "zh": "走盘山路到山顶停车区，下车步行至关门。从开放参观区斜拍，将石门与盘山路纳入同一画面。",
+      "ko": "고갯길로 정상 주차장까지 이동해 관문으로 걸어가세요. 개방 관람 구역에서 석문과 고갯길이 함께 들어오도록 비스듬히 찍으세요."
+    },
+    "questions": {
+      "q": {
+        "vi": "Đi theo đường hầm có tới cửa ải không?",
+        "en": "Does the tunnel take me to the gate?",
+        "zh": "走隧道能到海云关吗？",
+        "ko": "터널로 관문에 갈 수 있나요?"
+      },
+      "a": {
+        "vi": "Đặt điểm đến Hải Vân Quan trên đường đèo để tới bãi đỗ trên đỉnh.",
+        "en": "Set Hải Vân Gate on the pass road as the destination for the summit parking area.",
+        "zh": "把目的地设为盘山公路垭口上的海云关，从山顶停车区步行入内。",
+        "ko": "고갯길의 하이반 관문을 목적지로 설정해 정상 주차장에서 걸어가세요."
+      }
+    }
+  },
+  "ba-na-hills": {
+    "background": {
+      "vi": "Bà Nà có tiền thân là nơi nghỉ mát vùng núi thời Pháp thuộc. Các khu kiến trúc theo chủ đề và tuyến cáp treo ngày nay tạo nên trải nghiệm khác với dấu tích nghỉ dưỡng cũ.",
+      "en": "Bà Nà began as a colonial-era mountain retreat. Today’s themed buildings and cable-car network shape a different experience from that earlier hill station.",
+      "zh": "巴拿山早年是法属殖民时期的山地避暑地。今天的主题建筑与缆车网络构成了新的山地游览方式。",
+      "ko": "바나힐의 전신은 프랑스 식민지 시기의 산악 휴양지입니다. 현재는 테마 건축과 케이블카 노선이 산 위의 관람 동선을 이룹니다."
+    },
+    "route": {
+      "vi": "Đến ga cáp dưới núi và xem bảng ga trước khi lên. Từ quảng trường trong làng Pháp, tìm góc lấy các mái dốc theo từng lớp khi mây tan.",
+      "en": "Use the lower cable-car station and check the station board before ascending. When the clouds clear, find layered rooflines from the French Village plaza.",
+      "zh": "先到山下索道站看站点图，再上山。云散时可从法国村广场取景，拍出层层斜屋顶。",
+      "ko": "산 아래 케이블카 역에서 노선도를 확인한 뒤 올라가세요. 구름이 걷히면 프랑스 마을 광장에서 겹쳐 보이는 경사지붕을 담으세요."
+    },
+    "questions": {
+      "q": {
+        "vi": "Hẹn nhau ở đâu trước khi xuống núi?",
+        "en": "Where should we meet before going downhill?",
+        "zh": "下山前在哪里会合？",
+        "ko": "하산 전에 어디서 만나면 좋나요?"
+      },
+      "a": {
+        "vi": "Chốt tên ga cáp và giờ gặp trước khi tách nhóm ở trên núi.",
+        "en": "Agree on the cable-car station name and time before splitting up at the summit.",
+        "zh": "在山上分头游览前，先约定返程缆车站名称和会合时间。",
+        "ko": "산 위에서 흩어지기 전에 하행 케이블카 역 이름과 만날 시간을 정하세요."
+      }
+    }
+  },
+  "than-tai-hot-springs": {
+    "background": {
+      "vi": "Khu du lịch phát triển quanh nguồn nước khoáng nóng ở vùng núi phía tây. Hồ ngâm, lối lát và khu vui chơi được bố trí theo địa hình thung lũng.",
+      "en": "The park developed around hot mineral springs in the western hills. Bathing pools, paved paths and play areas follow the valley terrain.",
+      "zh": "园区围绕西部山区的热矿泉发展。泡池、铺装步道与玩水区依山谷地势布置。",
+      "ko": "서쪽 산지의 온천을 중심으로 조성된 공원입니다. 온천탕과 포장 산책로, 물놀이 구역이 계곡 지형을 따릅니다."
+    },
+    "route": {
+      "vi": "Từ cổng xem sơ đồ rồi chọn khu ngâm trước hoặc khu nước vui chơi. Chụp cảnh các hồ từ lối công cộng, tránh đưa người đang tắm vào ảnh.",
+      "en": "At the gate, choose between starting at the mineral baths or the water play area. Photograph the valley pools from a public path and keep bathers out of the frame.",
+      "zh": "在入口看图，选先泡温泉还是先玩水。从公共步道拍山谷池区，避开正在泡浴的游客。",
+      "ko": "입구 안내도에서 온천탕과 물놀이 구역 중 먼저 갈 곳을 고르세요. 공용 통로에서 계곡과 풀을 찍고 목욕 중인 사람은 화면에 넣지 마세요."
+    },
+    "questions": {
+      "q": {
+        "vi": "Đi cùng trẻ nên chọn khu nào trước?",
+        "en": "Where should families with children start?",
+        "zh": "带孩子时先去哪一区？",
+        "ko": "아이와 가면 어느 구역부터 보면 좋나요?"
+      },
+      "a": {
+        "vi": "Xem sơ đồ khu nước, đọc yêu cầu độ tuổi và nhiệt độ ghi tại từng bể.",
+        "en": "Use the water-area map and read age and temperature notices at each pool.",
+        "zh": "先看水区地图，再读各池的年龄要求和水温提示。",
+        "ko": "물놀이 구역 안내도를 보고 각 풀의 연령 조건과 수온 표지를 확인하세요."
+      }
+    }
+  },
+  "an-bang-beach": {
+    "background": {
+      "vi": "An Bàng là bãi cát ven làng ở phía đông bắc phố cổ Hội An. Lối xuống biển, hàng cây và các khu nghỉ nhỏ cho thấy cách sinh hoạt ven bờ đan với du lịch.",
+      "en": "An Bàng is a village beach northeast of Hội An old town. Public access lanes, tree lines and small places to stop show how coastal life mingles with tourism.",
+      "zh": "安邦海滩在会安古城东北、紧邻村落。公共下海通道、树荫和临海休息点展现了沿岸生活与旅游的联系。",
+      "ko": "안방 해변은 호이안 구시가지 북동쪽의 마을 해변입니다. 공공 진입로와 나무 그늘, 작은 쉼터에서 해안 생활과 관광이 만납니다."
+    },
+    "route": {
+      "vi": "Từ phố cổ đi theo Hai Bà Trưng đến lối xuống công cộng. Đứng gần lối lên, quay chéo dọc bờ để thấy dải cát kéo dài.",
+      "en": "From the old town, follow Hai Bà Trưng to the public access. Near that entrance, turn diagonally along the shoreline to show the length of the sand.",
+      "zh": "从古城沿二征夫人街到公共海滩通道。在通道旁斜向沿岸取景，能拍出沙岸延伸的长度。",
+      "ko": "구시가지에서 하이바쯩 거리를 따라 공공 해변 입구로 가세요. 출입로 근처에서 해안선을 비스듬히 찍으면 모래사장의 길이가 드러납니다."
+    },
+    "stewardship": {
+      "vi": "Bãi biển thuộc phường Hội An Tây. Khi có công trình bảo vệ bờ, đi theo lối đang mở và biển hướng dẫn tại bãi.",
+      "en": "The beach lies in Hội An Tây ward. During coastal protection works, use open paths and follow signs on the beach.",
+      "zh": "海滩位于会安西坊。护岸施工期间请走开放通道，并遵循海滩标示。",
+      "ko": "해변은 호이안떠이 동에 속합니다. 해안 보호 공사 중에는 열린 통로를 이용하고 현장 표지판을 따르세요."
+    },
+    "stewardshipSource": "https://cttdt.danangportal.gov.vn/vi/web/dng/w/gia-co-bo-bien-dung-la-chan-ben-vung-cho-bo-bien-hoi-an",
+    "questions": {
+      "q": {
+        "vi": "Nếu lối xuống đang sửa thì làm gì?",
+        "en": "What if the beach access is under repair?",
+        "zh": "下海通道维修时怎么办？",
+        "ko": "해변 진입로가 공사 중이면 어떻게 하나요?"
+      },
+      "a": {
+        "vi": "Theo biển chỉ dẫn tới lối đang mở và tránh đoạn bờ có rào chắn.",
+        "en": "Follow the signs to an open entrance and keep clear of fenced stretches.",
+        "zh": "按现场标示走开放入口，避开设围挡的岸段。",
+        "ko": "표지판이 안내하는 열린 통로를 이용하고 울타리가 있는 해안 구간은 피하세요."
+      }
+    }
+  },
+  "tra-que-village": {
+    "background": {
+      "vi": "Trà Quế cung cấp rau và rau thơm cho vùng Hội An. Các luống hẹp, lối nhỏ và cách tưới thủ công khiến người xem đọc được nhịp làm vườn.",
+      "en": "Trà Quế supplies vegetables and herbs to the Hội An area. Narrow beds, footpaths and hand watering reveal the rhythm of cultivation.",
+      "zh": "茶桂村为会安一带供应蔬菜和香草。窄菜畦、田埂和手工浇水让游客看得见日常农作的节奏。",
+      "ko": "짜께 마을은 호이안 일대에 채소와 허브를 공급합니다. 좁은 이랑과 오솔길, 손으로 물을 주는 모습에서 농사 리듬을 볼 수 있습니다."
+    },
+    "route": {
+      "vi": "Đến điểm đón của làng rồi đi trên lối giữa các vườn. Chụp chéo qua nhiều luống từ bờ, xin phép trước khi chụp người làm việc.",
+      "en": "Start at village reception and follow the paths between gardens. Frame several beds diagonally from the path and ask before photographing people at work.",
+      "zh": "从村接待点沿菜园之间的小路走。站在田边斜拍多排菜畦，拍摄劳作的人之前先询问。",
+      "ko": "마을 안내소에서 정원 사이 길로 들어가세요. 밭 가장자리에서 여러 이랑을 비스듬히 담고 일하는 사람을 촬영하기 전에 허락을 구하세요."
+    },
+    "questions": {
+      "q": {
+        "vi": "Có thể đi vào luống rau không?",
+        "en": "May I walk into the vegetable beds?",
+        "zh": "可以走进菜畦吗？",
+        "ko": "채소 이랑에 들어가도 되나요?"
+      },
+      "a": {
+        "vi": "Dùng lối giữa các vườn; chỉ vào luống khi người làm vườn mời.",
+        "en": "Use the paths between the gardens and enter a bed only with a grower’s invitation.",
+        "zh": "沿菜园间的小路走，获农户邀请后再进入菜畦。",
+        "ko": "밭 사이 길로 걷고 농부의 초대를 받은 경우에만 이랑으로 들어가세요."
+      }
+    },
+    "stewardship": {
+      "vi": "Làng thuộc phường Hội An Tây. Chính quyền phường và người dân cùng tổ chức đón khách; hoạt động trong vườn theo hướng dẫn của hộ trồng rau.",
+      "en": "The village is in Hội An Tây ward. The ward and residents help welcome visitors. Growers guide activities in their own gardens.",
+      "zh": "茶桂村位于会安西坊，坊当局与居民一同参与接待。进菜园体验时按农户指引。",
+      "ko": "마을은 호이안떠이 동에 있습니다. 동 당국과 주민이 방문객을 맞이하고 밭 체험은 재배 농가의 안내를 따릅니다."
+    },
+    "stewardshipSource": "https://hoiantay.danang.gov.vn/van-hoa-du-lich/phuong-hoi-an-tay-don-doan-khach-quoc-te-xong-dat-lang-rau-tra-que-325171"
+  },
+  "thanh-ha-pottery-village": {
+    "background": {
+      "vi": "Nghề gốm Thanh Hà gắn với thương cảng Hội An và sinh hoạt hai bờ Thu Bồn. Xưởng nhỏ, bàn xoay và sắc đất nung là dấu hiệu dễ quan sát trên đường làng.",
+      "en": "Thanh Hà pottery is tied to Hội An’s trading port and life along the Thu Bồn. Small workshops, wheels and the colour of fired clay are visible along the village lanes.",
+      "zh": "清河制陶与会安商港及秋盆河两岸的生活相连。沿村巷可观察小工坊、拉坯转盘和烧制陶器的颜色。",
+      "ko": "탄하 도예는 호이안 무역항과 투본강 주변 생활과 이어집니다. 마을길을 걸으면 작은 공방과 물레, 구운 흙의 빛깔을 볼 수 있습니다."
+    },
+    "route": {
+      "vi": "Từ lối vào làng, chọn xưởng cho khách quan sát. Chụp từ bên bàn xoay để thấy tay thợ và hình dáng chiếc bình nếu được đồng ý.",
+      "en": "From the village entrance, choose a workshop open to visitors. With permission, shoot from beside the wheel to show the artisan’s hands and the vessel taking shape.",
+      "zh": "从村口找一间接待游客的工坊。获同意后从转盘侧面拍，把工匠的双手和成形中的陶坯都放入画面。",
+      "ko": "마을 입구에서 관람객을 받는 공방을 고르세요. 허락을 받으면 물레 옆에서 장인의 손과 형태가 잡히는 그릇을 함께 찍으세요."
+    },
+    "questions": {
+      "q": {
+        "vi": "Muốn tự nặn gốm thì hỏi gì?",
+        "en": "What should I ask before trying pottery?",
+        "zh": "想亲手做陶，要先问什么？",
+        "ko": "도자기 체험 전에 무엇을 물어봐야 하나요?"
+      },
+      "a": {
+        "vi": "Hỏi giá, thời gian và sản phẩm có được mang về không.",
+        "en": "Ask the price, duration and whether you can take the piece home.",
+        "zh": "先问体验价格、时长和做好的作品能否带走。",
+        "ko": "가격과 소요 시간, 작품을 가져갈 수 있는지 물어보세요."
+      }
+    },
+    "stewardship": {
+      "vi": "Làng gốm nằm trong chương trình phối hợp bảo tồn điểm đến của các phường Hội An. Chủ xưởng hướng dẫn khách vào từng gian làm việc.",
+      "en": "The pottery village is part of a joint conservation programme across the Hội An wards. Workshop owners direct visitors within their premises.",
+      "zh": "清河陶艺村纳入会安各坊协作保护的范围，工坊内部由业主安排游客参观。",
+      "ko": "탄하 도자기 마을은 호이안의 여러 동이 협력하는 보전 사업에 포함됩니다. 공방 내부 관람은 각 공방 주인이 안내합니다."
+    },
+    "stewardshipSource": "https://hoiantay.danang.gov.vn/kinh-te-chinh-tri/ky-ket-quy-che-phoi-hop-cac-phuong-xa-hoi-an-hoi-an-dong-hoi-an-tay-tan-hiep-317949"
+  },
+  "bay-mau-coconut-forest": {
+    "background": {
+      "vi": "Rừng dừa nước ở Cẩm Thanh nằm trong vùng cửa sông Hội An và gắn với ký ức kháng chiến địa phương. Các lạch nhỏ cho thấy dừa nước mọc dày ở mép bùn.",
+      "en": "The Cẩm Thanh nipa forest lies in Hội An’s estuary and is linked to local wartime history. Its narrow channels reveal dense palms growing along the mud banks.",
+      "zh": "锦清的水椰林位于会安河口，并与当地战时历史相关。狭窄水道两边能看见密集长在泥岸上的水椰。",
+      "ko": "깜탄 니파야자 숲은 호이안 하구에 자리하며 지역 전쟁사와 관련이 있습니다. 좁은 수로를 따라 진흙 둑에 빽빽한 야자가 자랍니다."
+    },
+    "route": {
+      "vi": "Xác nhận tên bến và giá thuyền trước khi đi. Từ trong thuyền, giữ máy thấp để chụp lá dừa hai bên lạch khi thuyền chạy chậm.",
+      "en": "Confirm the landing and boat price first. When the boat slows, hold the camera low to frame nipa leaves on both sides of the channel.",
+      "zh": "出发前确认码头名称和船价。船速放慢时在船内低位取景，把两侧水椰叶一起拍入。",
+      "ko": "출발 전에 선착장 이름과 배 값을 확인하세요. 배가 천천히 움직일 때 카메라를 낮게 들고 수로 양쪽 잎을 담아 보세요."
+    },
+    "stewardship": {
+      "vi": "Ủy ban nhân dân cấp xã nơi có di tích chịu trách nhiệm thu phí tham quan. Đơn vị tại từng bến phục vụ chuyến thuyền.",
+      "en": "The local People’s Committee collects admission to the heritage site. Operators at each landing run boat trips.",
+      "zh": "遗址所在地的乡级人民委员会负责收取参观费，各码头的船只由当地运营方提供。",
+      "ko": "유적지 입장료는 관할 인민위원회가 징수하며 배편은 각 선착장의 업체가 운영합니다."
+    },
+    "stewardshipSource": "https://1022.vn/van-ban-phap-quy/quy-dinh-muc-thu-nop-quan-ly-va-su-dung-phi-tham-quan-khu-di-tich-lich-su-van-hoa-rung-dua-bay-mau-tren-dia-ban-thanh-pho-da-nang/",
+    "questions": {
+      "q": {
+        "vi": "Vé vào có bao gồm tiền thuyền không?",
+        "en": "Does the site admission include a boat ride?",
+        "zh": "景区门票包含船费吗？",
+        "ko": "입장료에 배편이 포함되나요?"
+      },
+      "a": {
+        "vi": "Hỏi riêng giá thuyền tại bến; phí tham quan di tích được quy định riêng.",
+        "en": "Ask the landing for a separate boat quote. Heritage-site admission is set separately.",
+        "zh": "景区参观费单独规定，到码头另问船价和船程。",
+        "ko": "유적지 관람료는 별도로 정해져 있으므로 선착장에서 배 요금을 따로 물어보세요."
+      }
+    }
+  },
+  "my-son-sanctuary": {
+    "background": {
+      "vi": "Mỹ Sơn là trung tâm đền tháp của Champa, được UNESCO ghi danh Di sản Thế giới. Tháp gạch và khung cửa sa thạch cho thấy hai vật liệu được dùng cùng nhau trong kiến trúc đền.",
+      "en": "Mỹ Sơn was a Champa temple centre and is a UNESCO World Heritage Site. Brick towers and sandstone door surrounds show how two materials worked together in temple architecture.",
+      "zh": "美山曾是占婆的寺塔中心，现为联合国教科文组织世界遗产。砖塔与砂岩门框展现两种材料在寺庙建筑中的结合。",
+      "ko": "미선은 참파의 사원 중심지였으며 유네스코 세계유산입니다. 벽돌탑과 사암 문틀에서 두 재료가 사원 건축에 함께 쓰인 방식을 볼 수 있습니다."
+    },
+    "route": {
+      "vi": "Đặt xe riêng tới khu đón khách Mỹ Sơn. Từ lối có biển ở cụm B, C và D, chụp hơi chếch để thấy độ dày của khung cửa và khối gạch phía sau.",
+      "en": "Arrange a separate ride to the visitor entrance. At groups B, C and D, shoot slightly from the side of the signed path to show the depth of the door surround and the brickwork behind it.",
+      "zh": "单独安排往返车辆到美山游客入口。到 B、C、D 组塔群后，从标记步道稍斜取景，可看清门框厚度和后方砖砌体。",
+      "ko": "미선 방문객 입구까지 별도 차량을 이용하세요. B·C·D 탑군의 표시된 길에서 비스듬히 찍어 문틀 깊이와 뒤편 벽돌 구조를 보여 주세요."
+    },
+    "questions": {
+      "q": {
+        "vi": "Nên tập trung ở cụm nào nếu ít thời gian?",
+        "en": "Which groups should I prioritise on a short visit?",
+        "zh": "时间紧时优先看哪几组塔？",
+        "ko": "시간이 짧으면 어느 탑군을 우선 보나요?"
+      },
+      "a": {
+        "vi": "Chọn cụm B, C và D rồi dành thời gian ở lối nhìn rõ khung cửa đá và thân tháp gạch.",
+        "en": "Choose groups B, C and D and pause where you can see both stone door surrounds and brick towers.",
+        "zh": "优先看 B、C、D 三组塔群，在能同时看清石门框和砖塔的位置多停一会儿。",
+        "ko": "B·C·D 탑군을 골라 석재 문틀과 벽돌탑이 함께 보이는 자리에서 시간을 보내세요."
+      }
+    }
+  },
+  "buddhist-culture-museum": {
+    "background": {
+      "vi": "Bảo tàng nằm trong chính điện chùa Quán Thế Âm. Tượng, pháp khí và đồ thờ cho thấy nhiều chất liệu và hình thức thực hành Phật giáo.",
+      "en": "The museum occupies the main hall of Quán Thế Âm Pagoda. Statues and ritual implements show different materials and forms of Buddhist practice.",
+      "zh": "博物馆设在观世音寺正殿内。佛像、法器与供奉器物展现不同材质与礼拜活动。",
+      "ko": "박물관은 꽌테엄 사원 법당 안에 있습니다. 불상과 의식 도구를 통해 불교 의례에 쓰인 다양한 재료와 형식을 볼 수 있습니다."
+    },
+    "route": {
+      "vi": "Từ cổng Sư Vạn Hạnh hỏi lối lên tầng hai. Đứng lệch khỏi mặt kính để giảm phản chiếu, và hỏi trước khi chụp hiện vật.",
+      "en": "At the Sư Vạn Hạnh gate ask for the second-floor exhibition. Stand at an angle to display glass to reduce reflections and ask before photographing objects.",
+      "zh": "从师万行街入口问去二楼展厅的路线。观察玻璃柜时稍偏一个角度减少反光，拍展品前先询问。",
+      "ko": "스반한 거리 입구에서 2층 전시실로 가는 길을 물어보세요. 유리 반사를 줄이려면 비스듬히 서고 전시품 촬영 전에 허락을 구하세요."
+    },
+    "questions": {
+      "q": {
+        "vi": "Bảo tàng nằm ở tầng nào?",
+        "en": "What floor is the museum on?",
+        "zh": "展厅在哪一层？",
+        "ko": "전시실은 몇 층인가요?"
+      },
+      "a": {
+        "vi": "Gian trưng bày nằm trên tầng hai khu chính điện chùa Quán Thế Âm.",
+        "en": "The displays are on the second floor of the main hall at Quán Thế Âm Pagoda.",
+        "zh": "展厅在观世音寺正殿二楼。",
+        "ko": "전시실은 꽌테엄 사원 법당 2층에 있습니다."
+      }
+    }
+  },
+  "kim-bong-carpentry-village": {
+    "background": {
+      "vi": "Thợ Kim Bồng từng làm nhà gỗ và đóng thuyền cho thương cảng Hội An. Các mộng, vết đục và cách chọn thớ gỗ cho thấy kỹ thuật còn được truyền trong làng.",
+      "en": "Kim Bồng carpenters built timber houses and boats for the port of Hội An. Joints, chisel marks and grain selection reveal techniques still handed down in the village.",
+      "zh": "金蓬工匠曾为会安商港造木屋和船。榫接、凿痕和选木纹的方式让人看见村中传承的工艺。",
+      "ko": "낌봉 목수들은 호이안 항구의 목조 주택과 배를 만들었습니다. 이음새와 끌 자국, 나뭇결 선택에서 마을에 전해지는 기술을 볼 수 있습니다."
+    },
+    "route": {
+      "vi": "Từ Cẩm Kim tới trung tâm làng nghề, đi bộ giữa các xưởng mở. Nếu được phép, chụp cận một mối ghép để thấy hướng thớ ở hai thanh gỗ.",
+      "en": "Go to the craft centre in Cẩm Kim and walk between open workshops. With permission, photograph a joint close up to show the grain direction in both pieces.",
+      "zh": "到锦金的工艺村中心后步行逛开放的工坊。获同意可近拍一处榫接，比较两块木料的纹理方向。",
+      "ko": "깜낌 공예 마을 중심에서 문을 연 공방 사이를 걸으세요. 허락을 받으면 이음새를 가까이 찍어 두 목재의 나뭇결 방향을 확인하세요."
+    },
+    "stewardship": {
+      "vi": "Hoạt động hướng dẫn tham quan do chính quyền Hội An tổ chức tại trung tâm làng nghề. Chủ xưởng quyết định khu vực khách được vào.",
+      "en": "Hội An’s local authorities set up guided visits at the craft centre. Workshop owners determine which areas visitors can enter.",
+      "zh": "会安地方政府在工艺村中心设立导览服务。工坊内部的开放范围由各工坊主决定。",
+      "ko": "호이안 지방 당국이 공예촌 센터에 관람 안내를 마련했습니다. 공방 내 관람 범위는 각 공방 주인이 정합니다."
+    },
+    "stewardshipSource": "https://www.hoianworldheritage.org.vn/vi/news/Thong-bao/thong-tin-khai-truong-hoat-dong-huong-dan-tham-quan-tai-lang-moc-kim-bong-2679.hwh",
+    "questions": {
+      "q": {
+        "vi": "Có thể xem thợ làm việc ở đâu?",
+        "en": "Where can I watch the artisans at work?",
+        "zh": "哪里能看到工匠做木工？",
+        "ko": "어디에서 목수의 작업을 볼 수 있나요?"
+      },
+      "a": {
+        "vi": "Hỏi tại trung tâm làng nghề về xưởng đang nhận khách rồi đi bộ đến xưởng đó.",
+        "en": "Ask at the craft centre which workshops are receiving visitors and walk to one of those.",
+        "zh": "先在工艺村中心问哪些工坊正接待游客，再步行过去。",
+        "ko": "공예촌 안내소에서 방문객을 받는 공방을 물어본 뒤 걸어가세요."
+      }
+    }
+  }
+}
