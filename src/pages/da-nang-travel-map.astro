@@ -1,0 +1,290 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import LanguageSwitch from '../components/LanguageSwitch.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import places from '../data/nearby.json';
+import { languages } from '../data/nearby-copy';
+import { faq, hotel, mapCopy, routes } from '../data/danang-travel-map';
+
+const names = new Map(places.map(place => [place.slug, place.names]));
+const itinerary = routes.map(route => ({
+  ...route,
+  stops: route.stops.map(stop => {
+    const name = names.get(stop.slug);
+    if (!name) throw new Error(`Missing nearby place: ${stop.slug}`);
+    return { ...stop, name };
+  }),
+  segments: route.stops.slice(1).map((end, index) => {
+    const start = route.stops[index];
+    const dx = end.x - start.x;
+    const dy = end.y - start.y;
+    return {
+      x: start.x,
+      y: start.y,
+      length: Math.hypot(dx, dy),
+      angle: Math.atan2(dy, dx)
+    };
+  })
+}));
+---
+<BaseLayout
+  title={mapCopy.title.vi} titleEn={mapCopy.title.en} titleZh={mapCopy.title.zh} titleKo={mapCopy.title.ko}
+  description={mapCopy.desc.vi} descriptionEn={mapCopy.desc.en}
+  descriptionZh={mapCopy.desc.zh} descriptionKo={mapCopy.desc.ko}
+  canonicalPath="/da-nang-travel-map/"
+>
+  <header class="guide-hero">
+    <div class="topbar">
+      <a class="brand" href="/"><img src="/favicon.svg" width="44" height="44" alt="" /><span class="brand-mark">CHỢ CỒN</span></a>
+      <LanguageSwitch />
+    </div>
+    <div class="map-shell map-lead">
+      <h1 class="display">{languages.map(lang => <span class={'lang-' + lang}>{mapCopy.title[lang]}</span>)}</h1>
+      <p>{languages.map(lang => <span class={'lang-' + lang}>{mapCopy.intro[lang]}</span>)}</p>
+      <a class="guide-back" href="/">← {languages.map(lang => <span class={'lang-' + lang}>{mapCopy.home[lang]}</span>)}</a>
+    </div>
+  </header>
+  <main class="map-shell map-content">
+    <section aria-labelledby="route-map-title">
+      <h2 class="display" id="route-map-title">{languages.map(lang => <span class={'lang-' + lang}>{mapCopy.map[lang]}</span>)}</h2>
+      <h3 id="route-index-title">{languages.map(lang => <span class={'lang-' + lang}>{mapCopy.legend[lang]}</span>)}</h3>
+      <nav aria-labelledby="route-index-title">
+        <ul class="route-index">
+          {itinerary.map(route => (
+            <li style={`--route-color:${route.color}`}>
+              <a href={`#${route.id}`}>{languages.map(lang => <span class={'lang-' + lang}>{route.title[lang]}</span>)}</a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+      <figure>
+        <figcaption id="map-caption">{languages.map(lang => <span class={'lang-' + lang}>{mapCopy.caption[lang]}</span>)}</figcaption>
+        <div class="map-scroll" tabindex="0" role="region" aria-labelledby="route-map-title" aria-describedby="map-caption">
+          <div class="map-sheet">
+            <div class="water han" aria-hidden="true"></div>
+            <div class="water sea" aria-hidden="true"></div>
+            <div class="mountain-inset" aria-hidden="true"></div>
+            <p class="feature north">{languages.map(lang => <span class={'lang-' + lang}>{mapCopy.north[lang]}</span>)}</p>
+            <a class="feature con" href="/">◆ {languages.map(lang => <span class={'lang-' + lang}>{mapCopy.con[lang]}</span>)}</a>
+            <p class="feature river-label">{languages.map(lang => <span class={'lang-' + lang}>{mapCopy.river[lang]}</span>)}</p>
+            <p class="feature sea-label">{languages.map(lang => <span class={'lang-' + lang}>{mapCopy.sea[lang]}</span>)}</p>
+            <a class="feature mountain-point" href="#nature">◆ {languages.map(lang => <span class={'lang-' + lang}>{mapCopy.mountPoint[lang]}</span>)}</a>
+            <p class="feature mountain-label">{languages.map(lang => <span class={'lang-' + lang}>{mapCopy.mountain[lang]}</span>)}</p>
+            <p class="feature villages">{languages.map(lang => <span class={'lang-' + lang}>{mapCopy.villages[lang]}</span>)}</p>
+            {itinerary.map(route => (
+              <div style={`--route-color:${route.color}`}>
+                {route.segments.map(segment => (
+                  <span class="route-line" aria-hidden="true" style={`left:${segment.x}px;top:${segment.y}px;width:${segment.length}px;transform:rotate(${segment.angle}rad)`}></span>
+                ))}
+                {route.stops.map((stop, index) => (
+                  <a class="map-pin" href={`#stop-${stop.slug}`} style={`left:${stop.x}px;top:${stop.y}px`}>
+                    <span class="pin-number">{index + 1}</span>
+                    <span class="pin-label">{languages.map(lang => <span class={'lang-' + lang}>{stop.name[lang]}</span>)}</span>
+                  </a>
+                ))}
+              </div>
+            ))}
+          </div>
+        </div>
+      </figure>
+    </section>
+    {itinerary.map(route => (
+      <section class="route" aria-labelledby={route.id} style={`--route-color:${route.color}`}>
+        <h2 class="display" id={route.id}>{languages.map(lang => <span class={'lang-' + lang}>{route.title[lang]}</span>)}</h2>
+        <p class="duration">{languages.map(lang => <span class={'lang-' + lang}>{route.duration[lang]}</span>)}</p>
+        <p>{languages.map(lang => <span class={'lang-' + lang}>{route.plan[lang]}</span>)}</p>
+        <ol class="route-stops">
+          {route.stops.map(stop => (
+            <li id={`stop-${stop.slug}`}>
+              <h3><a href={`/nearby/${stop.slug}/`}>{languages.map(lang => <span class={'lang-' + lang}>{stop.name[lang]}</span>)}</a></h3>
+              <p>{languages.map(lang => <span class={'lang-' + lang}>{stop.copy[lang]}</span>)}</p>
+            </li>
+          ))}
+        </ol>
+        <p class="source-heading">{languages.map(lang => <span class={'lang-' + lang}>{mapCopy.sources[lang]}</span>)}</p>
+        <ul class="route-sources">
+          {route.sources.map(source => (
+            <li><a href={source.url}>{languages.map(lang => <span class={'lang-' + lang}>{source.label[lang]}</span>)}</a></li>
+          ))}
+        </ul>
+      </section>
+    ))}
+    <section class="route" aria-labelledby="route-prep">
+      <h2 class="display" id="route-prep">{languages.map(lang => <span class={'lang-' + lang}>{mapCopy.prep[lang]}</span>)}</h2>
+      <p>{languages.map(lang => <span class={'lang-' + lang}>{mapCopy.tips[lang]}</span>)}</p>
+      <a href="https://nchmf.gov.vn/kttvsiteE/vi-VN/1/da-nang-w55.html">{languages.map(lang => <span class={'lang-' + lang}>{mapCopy.weather[lang]}</span>)}</a>
+      <aside class="stay-card" aria-labelledby="stay-title">
+        <h3 id="stay-title">{languages.map(lang => <span class={'lang-' + lang}>{hotel.title[lang]}</span>)}</h3>
+        <p>{languages.map(lang => <span class={'lang-' + lang}>{hotel.intro[lang]}</span>)}</p>
+        <p class="stay-disclosure" id="stay-disclosure">{languages.map(lang => <span class={'lang-' + lang}>{hotel.disclosure[lang]}</span>)}</p>
+        <a class="stay-cta" href={hotel.url} rel="sponsored" aria-describedby="stay-disclosure stay-external">
+          {languages.map(lang => <span class={'lang-' + lang}>{hotel.cta[lang]}</span>)} ↗
+        </a>
+        <p class="stay-external" id="stay-external">{languages.map(lang => <span class={'lang-' + lang}>{hotel.external[lang]}</span>)}</p>
+        <ul class="stay-policies">
+          <li><a href="/chinh-sach-rieng-tu/">{languages.map(lang => <span class={'lang-' + lang}>{hotel.sitePrivacy[lang]}</span>)}</a></li>
+          <li>{languages.map(lang => (
+            <a class={'lang-' + lang} href={lang === 'zh'
+              ? 'https://hk.trip.com/contents/service-guideline/privacy-policy.html?locale=zh_hk'
+              : 'https://hk.trip.com/contents/service-guideline/privacy-policy.html?locale=en_hk'}>{hotel.platformPrivacy[lang]}</a>
+          ))}</li>
+          <li>{languages.map(lang => (
+            <a class={'lang-' + lang} href={lang === 'zh'
+              ? 'https://hk.trip.com/contents/service-guideline/terms.html?locale=zh-HK'
+              : 'https://hk.trip.com/contents/service-guideline/terms.html?locale=en-HK'}>{hotel.platformTerms[lang]}</a>
+          ))}</li>
+        </ul>
+      </aside>
+    </section>
+    <section class="route route-faq" aria-labelledby="route-faq">
+      <h2 class="display" id="route-faq">{languages.map(lang => <span class={'lang-' + lang}>{mapCopy.faq[lang]}</span>)}</h2>
+      {faq.map(item => (
+        <details>
+          <summary>{languages.map(lang => <span class={'lang-' + lang}>{item.q[lang]}</span>)}</summary>
+          <div><p>{languages.map(lang => <span class={'lang-' + lang}>{item.a[lang]}</span>)}</p></div>
+        </details>
+      ))}
+    </section>
+  </main>
+  <SiteFooter />
+</BaseLayout>
+
+<style>
+  .map-shell { width: min(100% - 2rem, 72rem); margin-inline: auto; }
+  .map-lead { padding-block: clamp(2rem, 6vw, 4.5rem); }
+  .map-lead h1 { margin: 0; font-size: clamp(2rem, 6vw, 3.9rem); line-height: 1.1; }
+  .map-lead p, .route > p { max-width: 68ch; }
+  .map-content { padding-block: 1.5rem 3rem; overflow-wrap: anywhere; }
+  .map-content h2 { color: var(--ink); margin-block: 0 .6rem; font-size: clamp(1.55rem, 4vw, 2.35rem); }
+  .map-content h3 { margin-block: .65rem .35rem; font-size: 1rem; }
+  .route-index { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; padding: 0; margin: 0 0 1rem; }
+  .route-index a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: .45rem .7rem;
+    border: 1px solid var(--route-color);
+    border-left-width: 5px;
+    border-radius: .4rem;
+    color: var(--route-color);
+    background: #fffaf0;
+    font-weight: 700;
+  }
+  figure { margin: 0; }
+  figcaption { margin-block: 0 .55rem; }
+  .map-scroll {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    border: 1px solid var(--line);
+    border-radius: .6rem;
+    background: #f5ebd3;
+  }
+  .map-scroll:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+  .map-sheet {
+    position: relative;
+    isolation: isolate;
+    width: 1080px;
+    height: 826px;
+    overflow: hidden;
+    background: radial-gradient(#c4bca680 1px, transparent 1px) 3px 3px / 13px 13px, #f5ebd3;
+    color: var(--ink-deep);
+    font-size: 16px;
+    line-height: 1.3;
+    overflow-wrap: normal;
+  }
+  .water { position: absolute; background: #bbdde4; }
+  .han { left: 502px; top: -130px; width: 91px; height: 680px; transform: rotate(-8deg); border-radius: 38% 45% 62% 36%; }
+  .sea { left: 950px; top: -120px; width: 420px; height: 1000px; border-radius: 36% 0 0 44%; transform: rotate(-10deg); }
+  .mountain-inset { position: absolute; inset: 536px auto auto 22px; width: 397px; height: 248px; background: #e6edd8; border: 2px dashed #638457; border-radius: 1rem; }
+  .feature { position: absolute; z-index: 1; margin: 0; font-weight: 700; }
+  .north { left: 32px; top: 26px; }
+  .con { left: 110px; top: 176px; }
+  .river-label { left: 476px; top: 38px; }
+  .sea-label { right: 24px; top: 83px; }
+  .mountain-point { left: 690px; top: 488px; }
+  .mountain-label { left: 41px; top: 553px; }
+  .villages { left: 559px; top: 551px; }
+  .route-line {
+    position: absolute;
+    z-index: 1;
+    height: 0;
+    border-top: 4px dashed var(--route-color);
+    transform-origin: left center;
+    pointer-events: none;
+  }
+  .map-pin {
+    position: absolute;
+    z-index: 2;
+    display: flex;
+    width: max-content;
+    max-width: 158px;
+    transform: translate(-50%, -16px);
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    color: var(--ink-deep);
+    text-align: center;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 14px;
+  }
+  .map-pin:hover, .map-pin:focus-visible { z-index: 3; text-decoration: underline; }
+  .pin-number {
+    display: grid;
+    place-items: center;
+    min-width: 32px;
+    min-height: 32px;
+    padding-inline: .25rem;
+    color: white;
+    background: var(--route-color);
+    border: 2px solid #fffaf0;
+    border-radius: 50%;
+  }
+  .pin-label { padding: 2px 6px; border-radius: 4px; background: #fffaf0; }
+  .route { margin-block-start: 2.25rem; border-top: 3px solid var(--route-color, var(--line)); padding-block-start: 1.2rem; }
+  .route-stops { padding-inline-start: 1.7rem; }
+  .route-stops li { padding-inline-start: .3rem; }
+  .route-stops li::marker, .duration { color: var(--route-color); font-weight: 700; }
+  .route-stops p { margin-block: 0 1rem; max-width: 68ch; }
+  .source-heading { margin-bottom: .25rem; font-weight: 700; }
+  .route-sources { margin-top: 0; padding-inline-start: 1.4rem; }
+  .route-faq details { padding-block: .6rem; border-bottom: 1px solid var(--line); }
+  .route-faq summary { cursor: pointer; font-weight: 700; }
+  .route-faq details p { margin-block: .45rem .25rem; }
+  .stay-card {
+    box-sizing: border-box;
+    max-width: 68ch;
+    margin-block-start: 1.35rem;
+    padding: clamp(.85rem, 4vw, 1.5rem);
+    border: 1px solid var(--line);
+    border-left: 5px solid var(--ink);
+    border-radius: .6rem;
+    background: #fffaf0;
+    color: var(--ink-deep);
+  }
+  .stay-card h3 { margin-top: 0; font-size: 1.25rem; }
+  .stay-disclosure { margin-bottom: .55rem; font-size: .9375rem; }
+  .stay-cta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .5rem;
+    width: min(100%, 20rem);
+    min-height: 64px;
+    padding: .7rem .9rem;
+    border-radius: .4rem;
+    background: var(--ink);
+    color: white;
+    text-align: center;
+    font-size: 1.125rem;
+    font-weight: 800;
+  }
+  .stay-cta:hover { background: var(--ink-deep); }
+  .stay-cta:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+  .stay-external, .stay-policies { font-size: .9375rem; }
+  .stay-policies { margin-bottom: 0; padding-inline-start: 1.35rem; }
+  @media (max-width: 42rem) {
+    .stay-cta { width: 100%; }
+  }
+</style>

@@ -9,6 +9,25 @@ self.addEventListener('activate', event => event.waitUntil(
 self.addEventListener('fetch', event => {
   const request = event.request, url = new URL(request.url);
   if (request.method !== 'GET' || url.origin !== self.location.origin || url.pathname.startsWith('/api/')) return;
+  const mapRoute = /^\/(?:(en|zh|ko)\/)?da-nang-travel-map(?:\/|\.html|\/index\.html)?$/.exec(url.pathname);
+  if (mapRoute) {
+    const language = mapRoute[1] || 'vi';
+    const offlineMessage = {
+      vi: 'Bản đồ Đà Nẵng hiện không tải được. Hãy kết nối mạng và thử lại.',
+      en: 'The Da Nang map is unavailable offline. Reconnect and try again.',
+      zh: '离线时无法加载岘港地图。请连接网络后重试。',
+      ko: '오프라인에서는 다낭 지도를 열 수 없습니다. 인터넷에 연결한 뒤 다시 시도하세요.'
+    }[language];
+    event.respondWith(fetch(request, { cache: 'no-store' }).catch(() => new Response(offlineMessage, {
+      status: 503,
+      headers: {
+        'Content-Type': 'text/plain; charset=utf-8',
+        'Content-Language': language,
+        'Cache-Control': 'no-store'
+      }
+    })));
+    return;
+  }
   event.respondWith(fetch(request).then(response => {
     if (response.ok) {
       const copy = response.clone();
